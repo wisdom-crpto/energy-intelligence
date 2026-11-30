@@ -1,0 +1,434 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-01",
+  "generated_at": "2026-12-01T07:39:04+08:00",
+  "model": "Qoder",
+  "mode": "model",
+  "thesis": "本期主线是“通道正在被制度化定价，而能量与材料仍在跌价”：11 月 30 日四部门把锂电池铁路运输从例外状态改写成有标准、有分类、有时间表的公共供给，同一天的市场却给出相反的方向感——CEA 收跌 0.29%、CCER 逆势涨 5.00% 并反超配额，电池级碳酸锂基准价停在 85,500 元/吨的第三级台阶上。",
+  "summary": "11 月 30 日的三类信息指向同一次重估：四部门《关于加快提升锂电池铁路运输服务保障能力的意见》以 6 个方面 19 项措施把锂电池铁路运输制度化，力争到 2027 年有效打通储能型锂电池铁路通道、2028 年底前开展全面试运，并按企业名单、电芯体系与 SOC 30% 划分通用箱与专用箱；山西 2027 年度增量新能源机制电价竞价资质结果在 11 月 30 日至 12 月 2 日开放查询；同日全国碳市场 CEA 收于 87.01 元/吨、跌 0.29%，CCER 均价 90.71 元/吨、涨 5.00% 并反超配额，而成交仅 155,000 吨、1,405.95 万元；生意社电池级碳酸锂基准价停在 85,500 元/吨，月内跌 7.6%。通道与时长正在被重新定价，能量与材料仍在跌价。",
+  "relative_html": "2026/12/2026-12-01/Daily%20Intelligence.html",
+  "topics": [
+    "四部门锂电池铁路运输意见",
+    "储能型锂电池首次纳入铁路试运",
+    "通用集装箱与专用箱分类",
+    "SOC 不超过 30% 的三元锂",
+    "锂离子电池行业规范公告名单",
+    "DL1 型车改造",
+    "大吨位锂电池储能柜专用车辆",
+    "储能柜尺寸重量重心与铁路适配",
+    "中欧班列锂电池品类",
+    "《国际铁路货物联运协定》附件第 2 号",
+    "TB/T 30074 与 UN 38.3 检测鉴定",
+    "GB 38031/GB 44240/GB 43854 强标",
+    "《铁路危险货物品名表》特殊规定 72",
+    "试运项目参照《铁路交通事故调查处理规则》第六十四条",
+    "锂电池铁路运输重点企业名录",
+    "2027 年打通储能通道目标",
+    "2027 年底前拓展试运",
+    "2028 年底前全面试运",
+    "山西 2027 年度机制电价竞价",
+    "晋发改规发〔2025〕6 号",
+    "晋发改商品发〔2026〕243 号",
+    "新能源云竞价结果查询",
+    "网上国网与 95598 查询入口",
+    "CEA 收盘 87.01 元/吨",
+    "CEA 日内振幅超 10%",
+    "CCER 均价 90.71 元/吨",
+    "CCER 单日涨 5.00%",
+    "CCER 与 CEA 价格倒挂",
+    "复旦 12 月碳价指数预期",
+    "电池级碳酸锂基准价 85,500 元/吨",
+    "碳酸锂台阶式下跌",
+    "生意社指导价口径",
+    "远景能源 Gen 8 电池系统",
+    "Stadorf 400MW/1.6GWh",
+    "Elements Green",
+    "PROMERGON",
+    "2028 年初投运",
+    "蔚来 Clean Parks",
+    "西双版纳国家级自然保护区",
+    "UNDP 与 WWF 共建"
+  ],
+  "quote": {
+    "english": "As renewable energy expands, energy storage is essential to ensuring clean electricity is available when and where it is needed.",
+    "speaker": "Henry Peng, Senior Vice President of Envision Energy and President of EU & LATAM Regions",
+    "chinese": "随着可再生能源不断扩大，储能对于确保清洁电力在需要的时候和地点可用至关重要。",
+    "source_url": "https://www.prnewswire.com/news-releases/envision-energy-to-supply-gen-8-battery-systems-for-elements-greens-400mw--1-6-gwh-stadorf-bess-project-as-construction-begins-302952613.html"
+  },
+  "markets": [
+    {
+      "name": "CEA 2026 年 11 月 30 日收盘价",
+      "value": 87.01,
+      "unit": "元/吨",
+      "status": "全国碳市场当日收盘行情",
+      "source_url": "https://www.ccn.ac.cn/cets"
+    },
+    {
+      "name": "CEA 2026 年 11 月 30 日开盘价",
+      "value": 80.0,
+      "unit": "元/吨",
+      "status": "全国碳市场当日开盘行情",
+      "source_url": "https://www.ccn.ac.cn/cets"
+    },
+    {
+      "name": "CEA 2026 年 11 月 30 日最高价",
+      "value": 88.24,
+      "unit": "元/吨",
+      "status": "全国碳市场当日盘中最高",
+      "source_url": "https://www.ccn.ac.cn/cets"
+    },
+    {
+      "name": "CEA 2026 年 11 月 30 日最低价",
+      "value": 80.0,
+      "unit": "元/吨",
+      "status": "全国碳市场当日盘中最低",
+      "source_url": "https://www.ccn.ac.cn/cets"
+    },
+    {
+      "name": "CEA 2026 年 11 月 30 日涨跌幅",
+      "value": -0.29,
+      "unit": "%",
+      "status": "行情页给出的当日涨跌幅",
+      "source_url": "https://www.ccn.ac.cn/cets"
+    },
+    {
+      "name": "CEA 上一交易日（2026 年 11 月 27 日）收盘价",
+      "value": 87.26,
+      "unit": "元/吨",
+      "status": "行情页列示的上一交易日收盘",
+      "source_url": "https://www.ccn.ac.cn/cets"
+    },
+    {
+      "name": "CCER 2026 年 11 月 30 日成交均价",
+      "value": 90.71,
+      "unit": "元/吨",
+      "status": "全国碳市场当日成交均价",
+      "source_url": "https://www.ccn.ac.cn/cets"
+    },
+    {
+      "name": "CCER 2026 年 11 月 30 日成交量",
+      "value": 155000,
+      "unit": "吨",
+      "status": "全国碳市场当日成交量",
+      "source_url": "https://www.ccn.ac.cn/cets"
+    },
+    {
+      "name": "CCER 2026 年 11 月 30 日成交额",
+      "value": 14059500.0,
+      "unit": "元",
+      "status": "全国碳市场当日成交额",
+      "source_url": "https://www.ccn.ac.cn/cets"
+    },
+    {
+      "name": "CCER 2026 年 11 月 30 日涨跌幅",
+      "value": 5.0,
+      "unit": "%",
+      "status": "行情页给出的当日涨跌幅",
+      "source_url": "https://www.ccn.ac.cn/cets"
+    },
+    {
+      "name": "CEA 收盘价与 CCER 成交均价之差（11 月 30 日）",
+      "value": -3.7,
+      "unit": "元/吨",
+      "status": "本期按同一行情页的收盘价与成交均价计算的差值",
+      "source_url": "https://www.ccn.ac.cn/cets"
+    },
+    {
+      "name": "CEA 开盘价相对上一交易日收盘的折价（11 月 30 日）",
+      "value": -8.32,
+      "unit": "%",
+      "status": "本期按 80.00 与 87.26 两个披露值计算",
+      "source_url": "https://www.ccn.ac.cn/cets"
+    },
+    {
+      "name": "CEA 日内最高相对上一交易日收盘（11 月 30 日）",
+      "value": 1.12,
+      "unit": "%",
+      "status": "本期按 88.24 与 87.26 两个披露值计算",
+      "source_url": "https://www.ccn.ac.cn/cets"
+    },
+    {
+      "name": "12 月复旦碳价指数 CEA 中间价预期",
+      "value": 90.62,
+      "unit": "元/吨",
+      "status": "研究中心模型预期值，非成交均价",
+      "source_url": "https://www.cet.com.cn/cms/show-10678802.html"
+    },
+    {
+      "name": "12 月复旦碳价指数 CCER 中间价预期",
+      "value": 87.34,
+      "unit": "元/吨",
+      "status": "研究中心模型预期值，非成交均价",
+      "source_url": "https://www.cet.com.cn/cms/show-10678802.html"
+    },
+    {
+      "name": "12 月指数预期的 CEA 与 CCER 价差",
+      "value": 3.28,
+      "unit": "元/吨",
+      "status": "本期按两项中间价预期计算的差值",
+      "source_url": "https://www.cet.com.cn/cms/show-10678802.html"
+    },
+    {
+      "name": "2026 年 11 月 CEA 日均收盘价",
+      "value": 92.17,
+      "unit": "元/吨",
+      "status": "研究中心公布的月度日均收盘，环比下跌 4.62%",
+      "source_url": "https://www.cet.com.cn/cms/show-10678802.html"
+    },
+    {
+      "name": "2026 年 11 月 CEA 日均成交量环比",
+      "value": -18.2,
+      "unit": "%",
+      "status": "研究中心公布的月度成交量变化",
+      "source_url": "https://www.cet.com.cn/cms/show-10678802.html"
+    },
+    {
+      "name": "生意社电池级碳酸锂基准价 11-09",
+      "value": 92500,
+      "unit": "元/吨",
+      "status": "生意社已发布的交易指导价（当日涨跌幅见页面）",
+      "source_url": "https://m1.100ppi.com/vane/1162-%E7%A2%B3%E9%85%B8%E9%94%82-%E7%94%B5%E6%B1%A0%E7%BA%A7.html"
+    },
+    {
+      "name": "生意社电池级碳酸锂基准价 11-15",
+      "value": 91000,
+      "unit": "元/吨",
+      "status": "生意社已发布的交易指导价（当日涨跌幅见页面）",
+      "source_url": "https://m1.100ppi.com/vane/1162-%E7%A2%B3%E9%85%B8%E9%94%82-%E7%94%B5%E6%B1%A0%E7%BA%A7.html"
+    },
+    {
+      "name": "生意社电池级碳酸锂基准价 11-20",
+      "value": 91500,
+      "unit": "元/吨",
+      "status": "生意社已发布的交易指导价（当日涨跌幅见页面）",
+      "source_url": "https://m1.100ppi.com/vane/1162-%E7%A2%B3%E9%85%B8%E9%94%82-%E7%94%B5%E6%B1%A0%E7%BA%A7.html"
+    },
+    {
+      "name": "生意社电池级碳酸锂基准价 11-24",
+      "value": 90500,
+      "unit": "元/吨",
+      "status": "生意社已发布的交易指导价（当日涨跌幅见页面）",
+      "source_url": "https://m1.100ppi.com/vane/1162-%E7%A2%B3%E9%85%B8%E9%94%82-%E7%94%B5%E6%B1%A0%E7%BA%A7.html"
+    },
+    {
+      "name": "生意社电池级碳酸锂基准价 11-27",
+      "value": 85500,
+      "unit": "元/吨",
+      "status": "生意社已发布的交易指导价（当日涨跌幅见页面）",
+      "source_url": "https://m1.100ppi.com/vane/1162-%E7%A2%B3%E9%85%B8%E9%94%82-%E7%94%B5%E6%B1%A0%E7%BA%A7.html"
+    },
+    {
+      "name": "生意社电池级碳酸锂基准价 11-29",
+      "value": 85500,
+      "unit": "元/吨",
+      "status": "生意社已发布的交易指导价（当日涨跌幅见页面）",
+      "source_url": "https://m1.100ppi.com/vane/1162-%E7%A2%B3%E9%85%B8%E9%94%82-%E7%94%B5%E6%B1%A0%E7%BA%A7.html"
+    },
+    {
+      "name": "生意社电池级碳酸锂基准价 11-30",
+      "value": 85500,
+      "unit": "元/吨",
+      "status": "生意社已发布的交易指导价（当日涨跌幅见页面）",
+      "source_url": "https://m1.100ppi.com/vane/1162-%E7%A2%B3%E9%85%B8%E9%94%82-%E7%94%B5%E6%B1%A0%E7%BA%A7.html"
+    },
+    {
+      "name": "生意社电池级碳酸锂基准价 12 月 1 日",
+      "value": null,
+      "unit": "元/吨",
+      "status": "截稿时（12 月 1 日 07:30）页面该行为空值，未生成不等同于零价",
+      "source_url": "https://m1.100ppi.com/vane/1162-%E7%A2%B3%E9%85%B8%E9%94%82-%E7%94%B5%E6%B1%A0%E7%BA%A7.html"
+    },
+    {
+      "name": "电池级碳酸锂基准价 11 月 27 日单日涨跌",
+      "value": -5.52,
+      "unit": "%",
+      "status": "页面给出的当日涨跌幅",
+      "source_url": "https://m1.100ppi.com/vane/1162-%E7%A2%B3%E9%85%B8%E9%94%82-%E7%94%B5%E6%B1%A0%E7%BA%A7.html"
+    },
+    {
+      "name": "电池级碳酸锂基准价 11 月 30 日单日涨跌",
+      "value": 0.0,
+      "unit": "%",
+      "status": "页面给出的当日涨跌幅",
+      "source_url": "https://m1.100ppi.com/vane/1162-%E7%A2%B3%E9%85%B8%E9%94%82-%E7%94%B5%E6%B1%A0%E7%BA%A7.html"
+    },
+    {
+      "name": "电池级碳酸锂基准价 11 月月内累计变动",
+      "value": -7.6,
+      "unit": "%",
+      "status": "本期按 11 月 9 日与 11 月 30 日两个已发布行计算",
+      "source_url": "https://m1.100ppi.com/vane/1162-%E7%A2%B3%E9%85%B8%E9%94%82-%E7%94%B5%E6%B1%A0%E7%BA%A7.html"
+    },
+    {
+      "name": "德国 Stadorf 储能项目功率",
+      "value": 400,
+      "unit": "MW",
+      "status": "远景能源公告披露的项目功率",
+      "source_url": "https://www.prnewswire.com/news-releases/envision-energy-to-supply-gen-8-battery-systems-for-elements-greens-400mw--1-6-gwh-stadorf-bess-project-as-construction-begins-302952613.html"
+    },
+    {
+      "name": "德国 Stadorf 储能项目能量规模",
+      "value": 1.6,
+      "unit": "GWh",
+      "status": "远景能源公告披露的项目电量规模",
+      "source_url": "https://www.prnewswire.com/news-releases/envision-energy-to-supply-gen-8-battery-systems-for-elements-greens-400mw--1-6-gwh-stadorf-bess-project-as-construction-begins-302952613.html"
+    },
+    {
+      "name": "Stadorf 项目满功率最长放电时长",
+      "value": 4,
+      "unit": "小时",
+      "status": "远景能源公告表述",
+      "source_url": "https://www.prnewswire.com/news-releases/envision-energy-to-supply-gen-8-battery-systems-for-elements-greens-400mw--1-6-gwh-stadorf-bess-project-as-construction-begins-302952613.html"
+    },
+    {
+      "name": "锂电池铁路意见的措施数量",
+      "value": 19,
+      "unit": "项",
+      "status": "意见正文第七部分编号至 19，官方答记者问同口径",
+      "source_url": "https://www.nra.gov.cn/xxgk/gkml/ztjg/gfzd/zcjd/202611/t20261130_352435.shtml"
+    },
+    {
+      "name": "锂电池铁路意见的重点方面数量",
+      "value": 6,
+      "unit": "个",
+      "status": "答记者问概括的六个方面",
+      "source_url": "https://www.nra.gov.cn/xxgk/gkml/ztjg/gfzd/zcjd/202611/t20261130_352435.shtml"
+    },
+    {
+      "name": "储能型锂电池铁路通道目标年份",
+      "value": 2027,
+      "unit": "年（力争有效打通）",
+      "status": "意见总体要求中的年份目标",
+      "source_url": "https://www.nra.gov.cn/xxgk/gkml/ztjg/gfzd/gfxw/zuti/jgzf/202611/t20261130_352431.shtml"
+    },
+    {
+      "name": "全面试运截止年份",
+      "value": 2028,
+      "unit": "年（年底前开展全面试运）",
+      "status": "意见第 6 条的时间安排",
+      "source_url": "https://www.nra.gov.cn/xxgk/gkml/ztjg/gfzd/gfxw/zuti/jgzf/202611/t20261130_352431.shtml"
+    },
+    {
+      "name": "三元锂电池可用通用集装箱的荷电状态上限",
+      "value": 30,
+      "unit": "%（SOC 不超过）",
+      "status": "意见第 5 条的分类条件",
+      "source_url": "https://www.nra.gov.cn/xxgk/gkml/ztjg/gfzd/gfxw/zuti/jgzf/202611/t20261130_352431.shtml"
+    },
+    {
+      "name": "拓展试运窗口长度",
+      "value": 2,
+      "unit": "年（自意见印发之日起至 2027 年底前）",
+      "status": "意见第 6 条的时间安排",
+      "source_url": "https://www.nra.gov.cn/xxgk/gkml/ztjg/gfzd/gfxw/zuti/jgzf/202611/t20261130_352431.shtml"
+    },
+    {
+      "name": "山西资质审核结果查询窗口",
+      "value": 3,
+      "unit": "天（2026 年 11 月 30 日至 12 月 2 日）",
+      "status": "公告明确的窗口期",
+      "source_url": "http://fgw.shanxi.gov.cn/tzgg/202611/t20261130_10274709.shtml"
+    },
+    {
+      "name": "蔚来 Clean Parks 全球项目地数量",
+      "value": 20,
+      "unit": "个",
+      "status": "蔚来公告披露的累计项目地数量",
+      "source_url": "https://www.nio.cn/news/20261130001"
+    },
+    {
+      "name": "云南西双版纳国家级自然保护区总面积",
+      "value": 24.25,
+      "unit": "万公顷",
+      "status": "蔚来公告披露的保护区面积",
+      "source_url": "https://www.nio.cn/news/20261130001"
+    },
+    {
+      "name": "中国野生亚洲象最新监测种群数量",
+      "value": 400,
+      "unit": "头（近 400 头）",
+      "status": "蔚来公告引用的最新监测约数",
+      "source_url": "https://www.nio.cn/news/20261130001"
+    },
+    {
+      "name": "20 世纪 80 年代中国野生亚洲象种群数量",
+      "value": 150,
+      "unit": "头（约 150 头）",
+      "status": "蔚来公告引用的历史约数",
+      "source_url": "https://www.nio.cn/news/20261130001"
+    }
+  ],
+  "sources": {
+    "policy": [
+      {
+        "title": "国家铁路局 工业和信息化部 国家能源局 中国国家铁路集团有限公司关于加快提升锂电池铁路运输服务保障能力的意见",
+        "summary": "四部门联合印发的锂电池铁路运输意见全文，索引号 717835929/2026-01074、生成日期 2026 年 11 月 30 日、文号栏为“无”。总体要求提出力争到 2027 年储能型锂电池铁路运输通道有效打通、动力型锂电池运输规模显著扩大、企业综合物流成本进一步降低；第 5 条规定列入锂离子电池行业规范公告名单企业生产的磷酸铁锂电池与 SOC 不超过 30% 的三元锂电池可按托运人要求采用通用集装箱，其余须用阻燃隔热泄压排气专用箱；第 6 条安排自印发之日起至 2027 年底前拓展试运、2028 年底前全面试运；第 9、10 条要求研究 DL1 型车改造、研制大吨位储能柜运输车辆并引导企业在设计阶段统筹外形尺寸、整机重量、重心分布；第 17 条明确试运项目报送属地铁路监管局并履行程序后参照《铁路交通事故调查处理规则》第六十四条执行。",
+        "url": "https://www.nra.gov.cn/xxgk/gkml/ztjg/gfzd/gfxw/zuti/jgzf/202611/t20261130_352431.shtml",
+        "published": "2026-11-30",
+        "source": "国家铁路局官网（政府信息公开·监管执法）",
+        "primary": true
+      },
+      {
+        "title": "国家铁路局有关负责同志就《关于加快提升锂电池铁路运输服务保障能力的意见》答记者问",
+        "summary": "官方政策解读稿，索引号 717835929/2026-01077、生成日期 2026 年 11 月 30 日。披露动力型锂电池自 2024 年 11 月起以专用集装箱分批试运并已验证技术与安全可行性；说明意见从 6 个方面提出 19 项具体措施；指出储能型锂电池多数产品的外形尺寸、整机重量、重心分布与既有铁路车辆和装卸设备能力不适配，将打通通道、改造 DL1 型车与研制新型车辆、推动产品规格与运输装卸能力匹配；同时说明国际联运、包容审慎监管与动态监测评估安排。",
+        "url": "https://www.nra.gov.cn/xxgk/gkml/ztjg/gfzd/zcjd/202611/t20261130_352435.shtml",
+        "published": "2026-11-30",
+        "source": "国家铁路局官网（政策解读）",
+        "primary": true
+      },
+      {
+        "title": "关于 2027 年度增量新能源项目机制电价竞价资质审核结果的公告",
+        "summary": "山西省发展和改革委员会商品价格处 2026 年 11 月 30 日 11:30 发布，依据晋发改规发〔2025〕6 号与晋发改商品发〔2026〕243 号，明确 2027 年度增量新能源项目机制电价竞价资质审核工作已结束、审核结果以短信形式通知；公告自 2026 年 11 月 30 日开始至 12 月 2 日结束，集中式风电、分散式风电（集中式并网）、集中式光伏、分布式光伏（集中式并网）通过新能源云查询，分布式光伏通过网上国网 APP 与 95598 网站查询；后续节点按国网山西省电力有限公司竞价组织公告执行。公告未披露过审项目数量与规模。",
+        "url": "http://fgw.shanxi.gov.cn/tzgg/202611/t20261130_10274709.shtml",
+        "published": "2026-11-30",
+        "source": "山西省发展和改革委员会门户网站（通知公告）",
+        "primary": true
+      }
+    ],
+    "market": [
+      {
+        "title": "全国碳市场 2026 年 11 月 30 日 CEA 与 CCER 成交行情",
+        "summary": "可静态取数的全国碳市场数据页，逐字段核验 2026 年 11 月 30 日行情：CEA 开盘 80.00 元/吨、最高 88.24、最低 80.00、收盘 87.01、日涨跌 −0.29%，上一交易日（11 月 27 日）收盘 87.26 元/吨；CCER 成交量 155,000 吨、成交额 14,059,500.00 元、成交均价 90.71 元/吨、日涨跌 +5.00%。原始发布主体为上海环境能源交易所与北京绿色交易所，其官网行情页为客户端动态渲染，本期以该页数据为核验面并在正文标明口径。",
+        "url": "https://www.ccn.ac.cn/cets",
+        "published": "2026-11-30",
+        "source": "全国碳市场数据页（转引上海环境能源交易所、北京绿色交易所行情）",
+        "primary": true
+      },
+      {
+        "title": "生意社电池级碳酸锂基准价（元/吨）",
+        "summary": "生意社价格页 2026 年 12 月 1 日 07:30 访问所见：11 月 9 日 92,500、11 月 15 日 91,000、11 月 20 日 91,500、11 月 24 日 90,500、11 月 27 日 85,500（−5.52%）、11 月 29 日 85,500（0.00%）、11 月 30 日 85,500（0.00%），12 月 1 日行为空值。页面自注基准价“通常在当天下午 2 点前生成”，并说明生意社价格是基于价格大数据与生意社价格模型产生的交易指导价。",
+        "url": "https://m1.100ppi.com/vane/1162-%E7%A2%B3%E9%85%B8%E9%94%82-%E7%94%B5%E6%B1%A0%E7%BA%A7.html",
+        "published": "2026-11-30",
+        "source": "生意社（100ppi）基准价格页",
+        "primary": true
+      },
+      {
+        "title": "2026 年 12 月复旦碳价指数",
+        "summary": "复旦大学可持续发展研究中心 2026 年 11 月 29 日发布的 12 月指数：CEA 买入预期 85.72 元/吨、卖出 95.53、中间价 90.62；CCER 中间价预期 87.34 元/吨、中间价格指数 214.73、下跌 8.03%；11 月 CEA 日均收盘 92.17 元/吨、环比下跌 4.62%，日均成交量 252.04 万吨、环比下降约 18.2%。本期仅作 12 月预期口径的参照，用于与 11 月 30 日实际成交的相对关系对比，发布日不在“当日或前一日”窗口内。",
+        "url": "https://www.cet.com.cn/cms/show-10678802.html",
+        "published": "2026-11-29",
+        "source": "复旦大学可持续发展研究中心（中国能源网刊发）",
+        "primary": true
+      }
+    ],
+    "competitors": [
+      {
+        "title": "Envision Energy to Supply Gen 8 Battery Systems for Elements Green's 400 MW / 1.6 GWh Stadorf BESS Project as Construction Begins",
+        "summary": "远景能源经 PR Newswire 于 2026 年 11 月 30 日（电头 STADORF, Germany, Nov. 30, 2026）发布的英文公告：在德国下萨克森 Schwienau 的 Stadorf 项目开工，远景供应 Gen 8 电池系统，项目规模 400 MW/1.6 GWh、满功率最长 4 小时，并网已于 11 月取得，计划 2028 年初投运，业主 Elements Green、EPC 为 PROMERGON；稿内含远景能源高级副总裁、欧洲与拉美区域总裁 Henry Peng 的原话。",
+        "url": "https://www.prnewswire.com/news-releases/envision-energy-to-supply-gen-8-battery-systems-for-elements-greens-400mw--1-6-gwh-stadorf-bess-project-as-construction-begins-302952613.html",
+        "published": "2026-11-30",
+        "source": "PR Newswire（远景能源新闻稿）",
+        "primary": true
+      },
+      {
+        "title": "蔚来 Clean Parks 携手西双版纳国家级自然保护区，守护野生亚洲象",
+        "summary": "蔚来官网 2026 年 11 月 30 日发布的公告：蔚来与云南西双版纳国家级自然保护区签署合作协议，公司副总裁马麟与管护局局长李艳代表双方签署；保护区总面积约 24.25 万公顷；蔚来提供纯电车辆与充电设施用于巡护、监测、亚洲象预警与物资转运；Clean Parks 清朗国家公园生态共建计划全球项目地累计 20 个，共建方含 WWF 与深圳市一个地球自然基金会，计划由蔚来与 UNDP、WWF 共同发起；公告另述中国野生亚洲象由 20 世纪 80 年代约 150 头增至最新监测近 400 头。",
+        "url": "https://www.nio.cn/news/20261130001",
+        "published": "2026-11-30",
+        "source": "蔚来官网（资讯中心）",
+        "primary": true
+      }
+    ]
+  },
+  "search_text": "2026-12-01 能源日报 关键词：四部门锂电池铁路运输意见、储能型锂电池铁路试运、通用集装箱与专用集装箱分类、SOC 30%、DL1 型车改造、大吨位锂电池储能柜、TB/T 30074、联合国《试验和标准手册》第 38.3 节、GB 38031、GB 44240、GB 43854、《铁路危险货物品名表》特殊规定 72、中欧班列锂电池、《国际铁路货物联运协定》附件第 2 号、《铁路交通事故调查处理规则》第六十四条、2027 年打通储能通道、2028 年底全面试运、山西 2027 年度增量新能源机制电价竞价、资质审核结果、新能源云、网上国网、95598、晋发改规发〔2025〕6 号、晋发改商品发〔2026〕243 号、全国碳市场、CEA 87.01 元/吨、CEA 开盘 80.00、最高 88.24、跌幅 0.29%、CCER 90.71 元/吨、涨 5.00%、CCER 成交 155000 吨、成交额 14059500 元、价格倒挂、复旦碳价指数 12 月、CEA 中间价预期 90.62、CCER 中间价预期 87.34、11 月 CEA 日均收盘 92.17、生意社电池级碳酸锂基准价 85500 元/吨、11 月 27 日跌 5.52%、月内跌 7.6%、远景能源 Gen 8、Stadorf 400MW 1.6GWh、下萨克森 Schwienau、Elements Green、PROMERGON、4 小时、2028 年初投运、Henry Peng、蔚来 Clean Parks、西双版纳国家级自然保护区、24.25 万公顷、亚洲象 400 头、UNDP、WWF、深圳市一个地球自然基金会"
+}

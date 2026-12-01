@@ -504,7 +504,7 @@
         }
       ],
       "source_hashes": {
-        "2026-12-02": "4f4a3a9364bbeedd16e5e7c20ceb50f4d6a6d6459724442f9fc7639c96c58ad5"
+        "2026-12-02": "cbf4cf2536fee7d1c24496fbd42cd5bb7fd625ca49cef3b0c7fb1b93e82cb8c5"
       }
     }
   },
@@ -692,5 +692,5 @@
       }
     }
   ],
-  "generated_at": "2026-12-02T07:46:02+08:00"
+  "generated_at": "2026-12-02T07:48:26+08:00"
 }

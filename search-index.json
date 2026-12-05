@@ -1,6 +1,420 @@
 [
   {
     "schema_version": 1,
+    "date": "2026-12-06",
+    "generated_at": "2026-12-06T07:34:51+08:00",
+    "model": "Qoder",
+    "mode": "model",
+    "thesis": "本期主线是储能容量进入定价。德国日前电价 12 月 3 日达到 994.19 欧元/兆瓦时，为该竞价区历史最高值。研究机构测算 2 吉瓦四小时储能可把峰值降至 660 欧元。法国拟提前终止 3.7 吉瓦光伏上网电价合同。国内碳酸锂两条均差同步收窄，跌速减缓。",
+    "summary": "12 月 6 日日报覆盖 12 月 5 日发布的六条一手来源，政策一条、市场五条、竞对零条。政策侧为法国经济与能源部拟提前终止存量光伏上网电价合同，涉及约 225,000 个电站、合计 3.7 吉瓦，合同来自 S06、S10 与 S10B 三批法令，期限 20 年，政府称每年耗费财政 18 亿欧元。终止时间表按装机分档：500 千瓦及以上 2027 年 2 月底，100 至 500 千瓦 2027 年 7 月，100 千瓦以下 2027 年 11 月并配套替代机制，替代机制须符合欧盟微量国家援助规则。该措施 11 月 25 日在部门吹风会公布，修正案 11 月 26 日提交 2027 年预算案，参议院辩论原定 11 月 30 日，表决结果本期未取得，尚未生效。法国可再生能源工会反对，提示项目融资中无追索权银行贷款占比至少 80%。同一预算案第 82 条指向 S21 合同，工会称超过 8,000 份、对应投资约 100 亿欧元，国民议会经济事务委员会已在 10 月通过修正案删除该条。法国 2020 年曾批准追溯削减，2023 年 6 月因最高行政法院裁定未向欧盟委员会通报而放弃，当时涉及 436 座电站。市场侧第一条为德国电价极值：12 月 3 日 16:45 至 17:00 中欧时段日前电价 994.19 欧元/兆瓦时，为德国—卢森堡竞价区历史最高值，高峰负荷均价 786.69 欧元/兆瓦时为 2018 年 10 月并区以来最高，全天基荷均价 558.05 欧元/兆瓦时、较前一日上升 320.21 欧元。同一 15 分钟时段波兰 942 欧元、捷克 937 欧元、荷兰 925 欧元、奥地利 892 欧元。德国风电出力从周三 25.3 吉瓦降到周四 5.5 吉瓦、低于季节常态 17.5 吉瓦，剩余负荷从 39 吉瓦升到均值 59.5 吉瓦、高于常态 24.4 吉瓦、最贵时段可达 71 吉瓦，跨境输电容量已用满。弗劳恩霍夫太阳能系统研究所 Energy-Charts 负责人 Leonard Gandhi 测算，2 吉瓦四小时储能参与竞价可把价格降至 660 欧元/兆瓦时，该值为反事实测算而非观测值，研究所同时指出短时储能只适用于不超过两天的低可再生出力期。第二条为 pv magazine 欧洲周 2026 首日行业口径：欧盟上半年新增光伏约 34 吉瓦、同比增 2%，德国与西班牙上半年同比分别降 4% 与 6%，西班牙 1 至 10 月新增同比降 34%，波兰 6 月弃光比例超过 14%，德国 2025 年负电价约 575 小时、西班牙 2026 年约 970 小时，德国中标电价从 2020 年约 0.08 欧元/千瓦时降到近期约 0.048 欧元，贴现率上升约 350 至 400 个基点。波兰四小时电池容量市场折减系数从 2026 交付年的 90% 以上降到 2030 年的不足 20%，2026 年公布的光储混合购电协议约 1.2 吉瓦，独立光伏在购电协议中的份额几乎减半。第三条为智利 HIF 与日本出光兴产签署合成汽油商业协议，气源为麦哲伦大区蓬塔阿雷纳斯 Haru Oni 示范厂，年产能 130,000 升，配 3.4 兆瓦风机与 1.2 兆瓦电解槽，数量、金额与交付时间表未披露。第四与第五条为生意社 12 月 5 日 18:12 发布的碳酸锂均差：电池级负 2,100.00 元/吨，10 日均线 86,450 元、20 日均线 88,550 元，工业级负 2,150.00 元/吨，10 日均线 82,750 元、20 日均线 84,900 元，两个等级同日被判定由负向扩大转为缩小，平台表述为跌速减缓。均差为均线差，不是现货成交价，12 月 5 日基准价未更新，本期不引用 12 月 4 日的 90,000 元与 86,000 元作为新读数。竞对为零条，检索范围含巨潮资讯网特锐德（300001）公告与特来电、星星充电、云快充官方渠道，特锐德最近一份公告仍为 12 月 3 日预中标提示且上期已收录，特来电官网企业资讯为前端渲染、本次未取得可核验发布日期。国内官方与行业渠道周末静默：国家能源局能源要闻最新 12 月 4 日、局要闻最新 12 月 1 日，国家发展改革委新闻发布最新 12 月 4 日，世纪新能源网碳市场与储能频道最新 12 月 4 日，碳配额与 CCER 周末休市。上期八项明日关注本期全部没有新读数。今日为周日，按契约只出日报，不出周报与月报。",
+    "relative_html": "2026/12/2026-12-06/Daily%20Intelligence.html",
+    "topics": [
+      "储能容量进入定价",
+      "德国日前电价历史极值",
+      "2 吉瓦四小时储能情景",
+      "低可再生出力期",
+      "长时储能分层配置",
+      "法国提前终止上网电价合同",
+      "存量合同政策风险",
+      "无追索权银行贷款",
+      "独立光伏融资边界",
+      "捕获电价下行",
+      "负电价小时数",
+      "光储混合购电协议",
+      "波兰容量市场折减系数",
+      "智利合成汽油供应日本",
+      "碳酸锂均差收窄",
+      "周末数据静默"
+    ],
+    "quote": {
+      "english": "I think PV standalone, in most cases, is pretty much dead in Germany, at least at this point.",
+      "speaker": "Martin Supancic，天合光能业务发展总监。本句出自 pv magazine 欧洲周 2026 首日讨论，报道发布于 12 月 5 日。",
+      "chinese": "我认为独立光伏在德国多数情形下已经基本不可行，至少目前如此。",
+      "source_url": "https://www.pv-magazine.com/2026/12/05/standalone-pv-is-pretty-much-dead-in-germany/"
+    },
+    "markets": [
+      {
+        "name": "德国日前电价 15 分钟极值",
+        "value": 994.19,
+        "unit": "欧元/兆瓦时",
+        "status": "Montel 分析的 12 月 3 日 16:45 至 17:00 中欧时段读数，竞价区历史最高",
+        "source_url": "https://www.pv-magazine.com/2026/12/05/fraunhofer-ise-says-2-gw-of-batteries-could-curb-german-power-price-spikes/"
+      },
+      {
+        "name": "波兰同一时段日前电价",
+        "value": 942,
+        "unit": "欧元/兆瓦时",
+        "status": "Montel 分析的 12 月 3 日同一 15 分钟时段读数",
+        "source_url": "https://www.pv-magazine.com/2026/12/05/fraunhofer-ise-says-2-gw-of-batteries-could-curb-german-power-price-spikes/"
+      },
+      {
+        "name": "捷克同一时段日前电价",
+        "value": 937,
+        "unit": "欧元/兆瓦时",
+        "status": "Montel 分析的 12 月 3 日同一 15 分钟时段读数",
+        "source_url": "https://www.pv-magazine.com/2026/12/05/fraunhofer-ise-says-2-gw-of-batteries-could-curb-german-power-price-spikes/"
+      },
+      {
+        "name": "荷兰同一时段日前电价",
+        "value": 925,
+        "unit": "欧元/兆瓦时",
+        "status": "Montel 分析的 12 月 3 日同一 15 分钟时段读数",
+        "source_url": "https://www.pv-magazine.com/2026/12/05/fraunhofer-ise-says-2-gw-of-batteries-could-curb-german-power-price-spikes/"
+      },
+      {
+        "name": "奥地利同一时段日前电价",
+        "value": 892,
+        "unit": "欧元/兆瓦时",
+        "status": "Montel 分析的 12 月 3 日同一 15 分钟时段读数",
+        "source_url": "https://www.pv-magazine.com/2026/12/05/fraunhofer-ise-says-2-gw-of-batteries-could-curb-german-power-price-spikes/"
+      },
+      {
+        "name": "德国 2 吉瓦四小时储能情景价格",
+        "value": 660,
+        "unit": "欧元/兆瓦时",
+        "status": "弗劳恩霍夫太阳能系统研究所反事实测算，假设拍卖中已有 2 吉瓦四小时储能",
+        "source_url": "https://www.pv-magazine.com/2026/12/05/fraunhofer-ise-says-2-gw-of-batteries-could-curb-german-power-price-spikes/"
+      },
+      {
+        "name": "德国高峰负荷均价",
+        "value": 786.69,
+        "unit": "欧元/兆瓦时",
+        "status": "Montel 分析的 12 月 3 日高峰负荷时段均价，2018 年 10 月并区以来最高",
+        "source_url": "https://www.pv-magazine.com/2026/12/05/fraunhofer-ise-says-2-gw-of-batteries-could-curb-german-power-price-spikes/"
+      },
+      {
+        "name": "德国全天基荷均价",
+        "value": 558.05,
+        "unit": "欧元/兆瓦时",
+        "status": "Montel 分析的 12 月 3 日全天均价，2022 年 9 月 1 日以来最高",
+        "source_url": "https://www.pv-magazine.com/2026/12/05/fraunhofer-ise-says-2-gw-of-batteries-could-curb-german-power-price-spikes/"
+      },
+      {
+        "name": "德国基荷均价日增量",
+        "value": 320.21,
+        "unit": "欧元/兆瓦时",
+        "status": "Montel 分析的 12 月 3 日较前一日增量",
+        "source_url": "https://www.pv-magazine.com/2026/12/05/fraunhofer-ise-says-2-gw-of-batteries-could-curb-german-power-price-spikes/"
+      },
+      {
+        "name": "德国风电出力周三均值",
+        "value": 25.3,
+        "unit": "吉瓦",
+        "status": "报道引用的 12 月 2 日风电平均出力",
+        "source_url": "https://www.pv-magazine.com/2026/12/05/fraunhofer-ise-says-2-gw-of-batteries-could-curb-german-power-price-spikes/"
+      },
+      {
+        "name": "德国风电出力周四均值",
+        "value": 5.5,
+        "unit": "吉瓦",
+        "status": "报道引用的 12 月 3 日风电平均出力",
+        "source_url": "https://www.pv-magazine.com/2026/12/05/fraunhofer-ise-says-2-gw-of-batteries-could-curb-german-power-price-spikes/"
+      },
+      {
+        "name": "德国风电出力低于季节常态幅度",
+        "value": 17.5,
+        "unit": "吉瓦",
+        "status": "报道给出的 12 月 3 日偏离季节常态幅度",
+        "source_url": "https://www.pv-magazine.com/2026/12/05/fraunhofer-ise-says-2-gw-of-batteries-could-curb-german-power-price-spikes/"
+      },
+      {
+        "name": "德国剩余负荷周三均值",
+        "value": 39,
+        "unit": "吉瓦",
+        "status": "报道引用的 12 月 2 日剩余负荷平均值",
+        "source_url": "https://www.pv-magazine.com/2026/12/05/fraunhofer-ise-says-2-gw-of-batteries-could-curb-german-power-price-spikes/"
+      },
+      {
+        "name": "德国剩余负荷周四均值",
+        "value": 59.5,
+        "unit": "吉瓦",
+        "status": "报道引用的 12 月 3 日剩余负荷平均值",
+        "source_url": "https://www.pv-magazine.com/2026/12/05/fraunhofer-ise-says-2-gw-of-batteries-could-curb-german-power-price-spikes/"
+      },
+      {
+        "name": "德国剩余负荷高于季节常态幅度",
+        "value": 24.4,
+        "unit": "吉瓦",
+        "status": "报道给出的 12 月 3 日偏离季节常态幅度",
+        "source_url": "https://www.pv-magazine.com/2026/12/05/fraunhofer-ise-says-2-gw-of-batteries-could-curb-german-power-price-spikes/"
+      },
+      {
+        "name": "德国剩余负荷最贵时段可能峰值",
+        "value": 71,
+        "unit": "吉瓦",
+        "status": "报道给出的 12 月 3 日最贵 15 分钟时段可能值，非实测",
+        "source_url": "https://www.pv-magazine.com/2026/12/05/fraunhofer-ise-says-2-gw-of-batteries-could-curb-german-power-price-spikes/"
+      },
+      {
+        "name": "法国拟终止合同装机",
+        "value": 3.7,
+        "unit": "吉瓦",
+        "status": "法国经济与能源部 11 月 25 日吹风会口径，修正案尚未生效",
+        "source_url": "https://www.pv-magazine.com/2026/12/05/france-seeks-to-terminate-feed-in-tariff-contracts-for-3-7-gw-of-solar/"
+      },
+      {
+        "name": "法国受影响电站数量",
+        "value": 225000,
+        "unit": "个",
+        "status": "法国经济与能源部吹风会口径的约数",
+        "source_url": "https://www.pv-magazine.com/2026/12/05/france-seeks-to-terminate-feed-in-tariff-contracts-for-3-7-gw-of-solar/"
+      },
+      {
+        "name": "法国合同年财政成本",
+        "value": 18,
+        "unit": "亿欧元",
+        "status": "法国经济与能源部口径，只取原文欧元数值",
+        "source_url": "https://www.pv-magazine.com/2026/12/05/france-seeks-to-terminate-feed-in-tariff-contracts-for-3-7-gw-of-solar/"
+      },
+      {
+        "name": "法国项目融资无追索权贷款占比下限",
+        "value": 80,
+        "unit": "%",
+        "status": "法国可再生能源工会给出的下限值，原文表述为至少",
+        "source_url": "https://www.pv-magazine.com/2026/12/05/france-seeks-to-terminate-feed-in-tariff-contracts-for-3-7-gw-of-solar/"
+      },
+      {
+        "name": "法国 S21 合同数量下限",
+        "value": 8000,
+        "unit": "份",
+        "status": "法国可再生能源工会口径的下限值，原文表述为超过",
+        "source_url": "https://www.pv-magazine.com/2026/12/05/france-seeks-to-terminate-feed-in-tariff-contracts-for-3-7-gw-of-solar/"
+      },
+      {
+        "name": "法国 S21 对应投资规模",
+        "value": 100,
+        "unit": "亿欧元",
+        "status": "法国可再生能源工会口径的约数",
+        "source_url": "https://www.pv-magazine.com/2026/12/05/france-seeks-to-terminate-feed-in-tariff-contracts-for-3-7-gw-of-solar/"
+      },
+      {
+        "name": "法国 2023 年放弃追溯削减涉及电站",
+        "value": 436,
+        "unit": "座",
+        "status": "报道回顾的 2023 年 6 月政府放弃时涉及电站数",
+        "source_url": "https://www.pv-magazine.com/2026/12/05/france-seeks-to-terminate-feed-in-tariff-contracts-for-3-7-gw-of-solar/"
+      },
+      {
+        "name": "欧盟上半年新增光伏",
+        "value": 34,
+        "unit": "吉瓦",
+        "status": "SolarPower Europe 在 pv magazine 欧洲周披露的 2026 年上半年约数",
+        "source_url": "https://www.pv-magazine.com/2026/12/05/standalone-pv-is-pretty-much-dead-in-germany/"
+      },
+      {
+        "name": "欧盟上半年新增光伏同比增幅",
+        "value": 2,
+        "unit": "%",
+        "status": "SolarPower Europe 披露的 2026 年上半年同比增幅",
+        "source_url": "https://www.pv-magazine.com/2026/12/05/standalone-pv-is-pretty-much-dead-in-germany/"
+      },
+      {
+        "name": "西班牙新增光伏同比降幅",
+        "value": 34,
+        "unit": "%",
+        "status": "SolarPower Europe 披露的 2026 年 1 至 10 月同比降幅",
+        "source_url": "https://www.pv-magazine.com/2026/12/05/standalone-pv-is-pretty-much-dead-in-germany/"
+      },
+      {
+        "name": "波兰 6 月弃光比例下限",
+        "value": 14,
+        "unit": "%",
+        "status": "SolarPower Europe 披露的下限值，原文表述为超过",
+        "source_url": "https://www.pv-magazine.com/2026/12/05/standalone-pv-is-pretty-much-dead-in-germany/"
+      },
+      {
+        "name": "德国 2025 年负电价小时数",
+        "value": 575,
+        "unit": "小时",
+        "status": "天合光能在 pv magazine 欧洲周披露的约数",
+        "source_url": "https://www.pv-magazine.com/2026/12/05/standalone-pv-is-pretty-much-dead-in-germany/"
+      },
+      {
+        "name": "西班牙 2026 年负电价小时数",
+        "value": 970,
+        "unit": "小时",
+        "status": "FRV 德国负责人在欧洲周披露的约数",
+        "source_url": "https://www.pv-magazine.com/2026/12/05/standalone-pv-is-pretty-much-dead-in-germany/"
+      },
+      {
+        "name": "波兰四小时电池 2026 交付年折减系数下限",
+        "value": 90,
+        "unit": "%",
+        "status": "LCP Delta 披露的下限值，原文表述为超过",
+        "source_url": "https://www.pv-magazine.com/2026/12/05/standalone-pv-is-pretty-much-dead-in-germany/"
+      },
+      {
+        "name": "波兰四小时电池 2030 交付年折减系数上限",
+        "value": 20,
+        "unit": "%",
+        "status": "LCP Delta 披露的上限值，原文表述为不足",
+        "source_url": "https://www.pv-magazine.com/2026/12/05/standalone-pv-is-pretty-much-dead-in-germany/"
+      },
+      {
+        "name": "2026 年光储混合购电协议容量",
+        "value": 1.2,
+        "unit": "吉瓦",
+        "status": "Pexapark 记录的公布容量约数",
+        "source_url": "https://www.pv-magazine.com/2026/12/05/standalone-pv-is-pretty-much-dead-in-germany/"
+      },
+      {
+        "name": "德国 2020 年中标电价",
+        "value": 0.08,
+        "unit": "欧元/千瓦时",
+        "status": "天合光能披露的约数",
+        "source_url": "https://www.pv-magazine.com/2026/12/05/standalone-pv-is-pretty-much-dead-in-germany/"
+      },
+      {
+        "name": "德国近期中标电价",
+        "value": 0.048,
+        "unit": "欧元/千瓦时",
+        "status": "天合光能披露的近期拍卖约数",
+        "source_url": "https://www.pv-magazine.com/2026/12/05/standalone-pv-is-pretty-much-dead-in-germany/"
+      },
+      {
+        "name": "德国项目贴现率上升幅度下限",
+        "value": 350,
+        "unit": "个基点",
+        "status": "天合光能披露的区间下限",
+        "source_url": "https://www.pv-magazine.com/2026/12/05/standalone-pv-is-pretty-much-dead-in-germany/"
+      },
+      {
+        "name": "德国项目贴现率上升幅度上限",
+        "value": 400,
+        "unit": "个基点",
+        "status": "天合光能披露的区间上限",
+        "source_url": "https://www.pv-magazine.com/2026/12/05/standalone-pv-is-pretty-much-dead-in-germany/"
+      },
+      {
+        "name": "智利 Haru Oni 合成汽油年产能",
+        "value": 130000,
+        "unit": "升",
+        "status": "HIF Global 披露的示范厂年产能",
+        "source_url": "https://www.pv-magazine.com/2026/12/05/chile-to-supply-japan-with-synthetic-gasoline-produced-from-green-hydrogen/"
+      },
+      {
+        "name": "智利 Haru Oni 配套风机容量",
+        "value": 3.4,
+        "unit": "兆瓦",
+        "status": "报道披露的示范厂配套风机容量",
+        "source_url": "https://www.pv-magazine.com/2026/12/05/chile-to-supply-japan-with-synthetic-gasoline-produced-from-green-hydrogen/"
+      },
+      {
+        "name": "智利 Haru Oni 配套电解槽容量",
+        "value": 1.2,
+        "unit": "兆瓦",
+        "status": "报道披露的示范厂配套电解槽容量",
+        "source_url": "https://www.pv-magazine.com/2026/12/05/chile-to-supply-japan-with-synthetic-gasoline-produced-from-green-hydrogen/"
+      },
+      {
+        "name": "智利 Haru Oni 建设投资",
+        "value": 7800,
+        "unit": "万美元",
+        "status": "HIF Global 披露的建设投资额",
+        "source_url": "https://www.pv-magazine.com/2026/12/05/chile-to-supply-japan-with-synthetic-gasoline-produced-from-green-hydrogen/"
+      },
+      {
+        "name": "电池级碳酸锂 12 月 5 日均差",
+        "value": -2100,
+        "unit": "元/吨",
+        "status": "生意社 12 月 5 日 18:12 发布的 10 日均线减 20 日均线",
+        "source_url": "https://www.100ppi.com/news/detail-20261205-6593148.html"
+      },
+      {
+        "name": "电池级碳酸锂 10 日均线",
+        "value": 86450,
+        "unit": "元/吨",
+        "status": "生意社 12 月 5 日均差公告披露的 M10",
+        "source_url": "https://www.100ppi.com/news/detail-20261205-6593148.html"
+      },
+      {
+        "name": "电池级碳酸锂 20 日均线",
+        "value": 88550,
+        "unit": "元/吨",
+        "status": "生意社 12 月 5 日均差公告披露的 M20",
+        "source_url": "https://www.100ppi.com/news/detail-20261205-6593148.html"
+      },
+      {
+        "name": "工业级碳酸锂 12 月 5 日均差",
+        "value": -2150,
+        "unit": "元/吨",
+        "status": "生意社 12 月 5 日 18:12 发布的 10 日均线减 20 日均线",
+        "source_url": "https://www.100ppi.com/news/detail-20261205-6593130.html"
+      },
+      {
+        "name": "工业级碳酸锂 10 日均线",
+        "value": 82750,
+        "unit": "元/吨",
+        "status": "生意社 12 月 5 日均差公告披露的 M10",
+        "source_url": "https://www.100ppi.com/news/detail-20261205-6593130.html"
+      },
+      {
+        "name": "工业级碳酸锂 20 日均线",
+        "value": 84900,
+        "unit": "元/吨",
+        "status": "生意社 12 月 5 日均差公告披露的 M20",
+        "source_url": "https://www.100ppi.com/news/detail-20261205-6593130.html"
+      }
+    ],
+    "sources": {
+      "policy": [
+        {
+          "title": "France seeks to terminate feed-in tariff contracts for 3.7 GW of solar",
+          "summary": "法国经济与能源部拟提前终止 S06、S10 与 S10B 三批法令下的 20 年光伏上网电价合同，涉及约 225,000 个电站、合计 3.7 吉瓦，含户用项目。政府称这批合同每年耗费财政 18 亿欧元。终止时间表按装机分档：500 千瓦及以上 2027 年 2 月底，100 至 500 千瓦 2027 年 7 月，100 千瓦以下 2027 年 11 月并配套替代机制，替代机制须符合欧盟微量国家援助规则。措施于 11 月 25 日部门吹风会公布，修正案 11 月 26 日提交 2027 年预算案，参议院辩论原定 11 月 30 日，表决结果本文未披露，措施尚未生效。法国可再生能源工会反对，称其突然且不负责任，提示项目融资中无追索权银行贷款占比至少 80%。同一预算案第 82 条指向 S21 合同（2021 年 10 月 6 日法令，300 至 500 千瓦），工会称超过 8,000 份、对应投资约 100 亿欧元，国民议会经济事务委员会已在 10 月通过修正案删除该条。原文欧元金额旁的美元换算存在明显笔误，本期只引用欧元数值。",
+          "url": "https://www.pv-magazine.com/2026/12/05/france-seeks-to-terminate-feed-in-tariff-contracts-for-3-7-gw-of-solar/",
+          "published": "2026-12-05",
+          "source": "pv magazine（德国光伏行业媒体）",
+          "primary": true
+        }
+      ],
+      "market": [
+        {
+          "title": "Fraunhofer ISE says 2 GW of batteries could curb German power price spikes",
+          "summary": "12 月 3 日（周四）德国日前电价在 16:45 至 17:00 中欧时段达到 994.19 欧元/兆瓦时，为德国—卢森堡竞价区历史最高值。Montel 口径高峰负荷均价 786.69 欧元/兆瓦时，为 2018 年 10 月并区以来最高，全天基荷均价 558.05 欧元/兆瓦时、较前一日上升 320.21 欧元。同一 15 分钟时段波兰 942 欧元、捷克 937 欧元、荷兰 925 欧元、奥地利 892 欧元。德国风电平均出力从周三 25.3 吉瓦降到周四 5.5 吉瓦、低于季节常态 17.5 吉瓦，剩余负荷从 39 吉瓦升到均值 59.5 吉瓦、高于常态 24.4 吉瓦、最贵 15 分钟时段可能达 71 吉瓦。弗劳恩霍夫太阳能系统研究所 Energy-Charts 负责人 Leonard Gandhi 在周四网络研讨会测算，2 吉瓦四小时储能参与竞价可把价格降至 660 欧元/兆瓦时，该值为反事实测算而非观测值。研究所指出短时储能只适用于不超过两天的低可再生出力期，更长时段需长时储能与可靠容量。事件日为 12 月 3 日，报道发布日为 12 月 5 日。页面署名 Sandra Enkhardt。",
+          "url": "https://www.pv-magazine.com/2026/12/05/fraunhofer-ise-says-2-gw-of-batteries-could-curb-german-power-price-spikes/",
+          "published": "2026-12-05",
+          "source": "pv magazine（德国光伏行业媒体）",
+          "primary": true
+        },
+        {
+          "title": "'Standalone PV is pretty much dead in Germany'",
+          "summary": "pv magazine 欧洲周 2026 首日讨论报道。天合光能业务发展总监 Martin Supancic 称独立光伏在德国多数情形已不可行，两个外部冲击为利率上升与电力收入下降，贴现率上升约 350 至 400 个基点，德国 2025 年负电价约 575 小时，中标电价从 2020 年约 0.08 欧元/千瓦时降到近期约 0.048 欧元。SolarPower Europe 市场情报负责人 Raffaele Rossi 披露欧盟上半年新增光伏约 34 吉瓦、同比增 2%，德国与西班牙上半年同比降 4% 与 6%，西班牙 1 至 10 月新增同比降 34%，波兰 6 月弃光比例超过 14%。LCP Delta 储能负责人 Tom Smout 称储能收入支持正在退去，波兰四小时电池容量市场折减系数从 2026 交付年的 90% 以上降到 2030 年的不足 20%。Pexapark 的 Clemens Fessler 披露 2026 年公布的光储混合购电协议约 1.2 吉瓦，独立光伏份额几乎减半，混合技术购电协议容量接近翻倍。FRV 德国董事总经理 Amós Guillén Duarte 称低捕获电价会长期存在，西班牙 2026 年负电价约 970 小时。页面署名 Blathnaid O'Dea 与 Michael Fuhs。",
+          "url": "https://www.pv-magazine.com/2026/12/05/standalone-pv-is-pretty-much-dead-in-germany/",
+          "published": "2026-12-05",
+          "source": "pv magazine（德国光伏行业媒体）",
+          "primary": true
+        },
+        {
+          "title": "Chile to supply Japan with synthetic gasoline produced from green hydrogen",
+          "summary": "HIF Chile（HIF Global 子公司）与日本出光兴产签署商业协议，向日本供应 Haru Oni 示范厂生产的合成汽油用于测试与示范。出光兴产自 2024 年起为 HIF Global 股东与战略伙伴。协议数量、财务条款与交付时间表未披露。示范厂位于麦哲伦大区蓬塔阿雷纳斯，2022 年 12 月投运，年产能 130,000 升，配 3.4 兆瓦西门子歌美飒风机与 1.2 兆瓦西门子能源电解槽，HIF Global 称建设投资 7,800 万美元。工艺为绿氢与生物源二氧化碳合成甲醇再制汽油，计划增设直接空气捕集装置。2025 年 10 月取得欧盟 RFNBO 认证，2024 年向欧美出口 100,000 升。页面署名 Luis Ini。",
+          "url": "https://www.pv-magazine.com/2026/12/05/chile-to-supply-japan-with-synthetic-gasoline-produced-from-green-hydrogen/",
+          "published": "2026-12-05",
+          "source": "pv magazine（德国光伏行业媒体）",
+          "primary": true
+        },
+        {
+          "title": "生意社碳酸锂-电池级12月5日均差为-2100.00元/吨 由负向扩大转为缩小",
+          "summary": "生意社 2026 年 12 月 5 日 18:12 发布。电池级碳酸锂当日均差为 -2100.00 元/吨，均差等于 10 日均线 86450.00 元减 20 日均线 88550.00 元。平台判定当日均差由负向扩大转为缩小，表述为跌速减缓、行情出现拐点现象。均差为均线差值，不是现货成交价。当日基准价未发布，本期不引用 12 月 4 日基准价作为新读数。",
+          "url": "https://www.100ppi.com/news/detail-20261205-6593148.html",
+          "published": "2026-12-05",
+          "source": "生意社（上海生意社信息服务有限公司）",
+          "primary": true
+        },
+        {
+          "title": "生意社碳酸锂-工业级12月5日均差为-2150.00元/吨 由负向扩大转为缩小",
+          "summary": "生意社 2026 年 12 月 5 日 18:12 发布。工业级碳酸锂当日均差为 -2150.00 元/吨，均差等于 10 日均线 82750.00 元减 20 日均线 84900.00 元。平台判定当日均差由负向扩大转为缩小，表述为跌速减缓、行情出现拐点现象。均差为均线差值，不是现货成交价。当日基准价未发布。",
+          "url": "https://www.100ppi.com/news/detail-20261205-6593130.html",
+          "published": "2026-12-05",
+          "source": "生意社（上海生意社信息服务有限公司）",
+          "primary": true
+        }
+      ],
+      "competitors": []
+    },
+    "search_text": "2026-12-06 能源日报 储能容量进入定价 德国日前电价 994.19 欧元/兆瓦时 15 分钟极值 德国卢森堡竞价区 高峰负荷均价 786.69 基荷均价 558.05 风电出力 5.5 吉瓦 剩余负荷 59.5 吉瓦 弗劳恩霍夫太阳能系统研究所 Energy-Charts Leonard Gandhi 2 吉瓦四小时储能 660 欧元 反事实测算 Montel 波兰 942 捷克 937 荷兰 925 奥地利 892 低可再生出力期 长时储能 地下洞穴储氢 法国 提前终止 上网电价合同 3.7 吉瓦 225000 个电站 S06 S10 S10B S21 2027 年预算案 第 82 条 18 亿欧元 无追索权银行贷款 80% 法国可再生能源工会 SER 参议院 微量国家援助 436 座电站 pv magazine 欧洲周 2026 天合光能 Martin Supancic 独立光伏 捕获电价 负电价 575 小时 970 小时 贴现率 350 400 个基点 中标电价 0.08 0.048 欧元/千瓦时 SolarPower Europe 34 吉瓦 西班牙 34% 波兰 弃光 14% 容量市场折减系数 20% LCP Delta Pexapark 光储混合购电协议 1.2 吉瓦 智利 HIF Global 出光兴产 Idemitsu 合成汽油 e-gasoline Haru Oni 蓬塔阿雷纳斯 麦哲伦 130000 升 3.4 兆瓦风机 1.2 兆瓦电解槽 César Norton 数量金额交付时间未披露 生意社 碳酸锂 电池级 均差 -2100 工业级 -2150 10 日均线 86450 20 日均线 88550 82750 84900 跌速减缓 负向扩大转为缩小 基准价未更新 碳配额 CCER 周末休市 特锐德 300001 特来电 星星充电 云快充 国家能源局 国家发展改革委 周末静默 周日只出日报"
+  },
+  {
+    "schema_version": 1,
     "date": "2026-12-05",
     "generated_at": "2026-12-05T07:36:23+08:00",
     "model": "Qoder",

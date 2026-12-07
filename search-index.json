@@ -1,6 +1,353 @@
 [
   {
     "schema_version": 1,
+    "date": "2026-12-08",
+    "generated_at": "2026-12-08T07:31:37+08:00",
+    "model": "Qoder",
+    "mode": "model",
+    "thesis": "本期主线是故障单位与定价单位同步变大。一次网络攻击让 LG 新能源 15 座工厂离线，12 月 7 日恢复 7 座。青海演习把现货市场技术支持系统核心服务器崩溃设为科目。中国新规给新能源接入设定时限，巴西首次储能招标成交 3 吉瓦。电池级氢氧化锂基准价停在 77000 元/吨，位于一年内低位。",
+    "summary": "2026-12-08 共 11 条一手来源，政策四条、市场五条、竞对两条。主线为故障单位与定价单位同步变大。政策端含南方能源监管局百色整改、西北能源监管局青海演习、江苏 11 月许可数据与新能源接入时限报道。市场端含电池级氢氧化锂基准价与均差、巴西与巴拿马储能招标、AEMO 首份需求侧机遇声明。竞对端含 LG 新能源恢复进度与 Vestas 叶片事故。演习事件日、页面发布日与报价基准日已在正文分别标注。",
+    "relative_html": "2026/12/2026-12-08/Daily%20Intelligence.html",
+    "topics": [
+      "网络攻击",
+      "电力现货市场",
+      "厂网分开",
+      "统一调度",
+      "接入时限",
+      "储能招标",
+      "本地含量",
+      "强制配储",
+      "叶片事故",
+      "氢氧化锂",
+      "均差",
+      "电力业务许可",
+      "分布式光伏",
+      "AEMO",
+      "需求侧",
+      "数据中心",
+      "巴西",
+      "巴拿马",
+      "Vestas",
+      "LG新能源"
+    ],
+    "quote": {
+      "english": "For too long, Australia has focused overwhelmingly on how to build more energy supply, without giving enough attention to how energy can be used more efficiently and flexibly.",
+      "speaker": "Jeremy Sung，能源效率理事会政策主管",
+      "chinese": "很长时间里，澳大利亚把注意力放在多建供给上，对如何更高效、更灵活地用电关注不足。译文与原文逐句对应。原句为该机构对草案的公开回应。",
+      "source_url": "https://reneweconomy.com.au/landmark-moment-aemo-finally-turns-to-demand-rather-than-supply-as-consumers-rush-to-electrify/"
+    },
+    "markets": [
+      {
+        "name": "电池级氢氧化锂基准价",
+        "value": 77000.0,
+        "unit": "元/吨",
+        "status": "actual",
+        "source_url": "https://www.100ppi.com/news/detail-20261207-6594725.html"
+      },
+      {
+        "name": "电池级氢氧化锂月初基准价",
+        "value": 76000.0,
+        "unit": "元/吨",
+        "status": "actual",
+        "source_url": "https://www.100ppi.com/news/detail-20261207-6594725.html"
+      },
+      {
+        "name": "电池级氢氧化锂日涨幅",
+        "value": 0.0,
+        "unit": "百分比",
+        "status": "actual",
+        "source_url": "https://www.100ppi.com/news/detail-20261207-6594725.html"
+      },
+      {
+        "name": "电池级氢氧化锂年度最小值",
+        "value": 76000.0,
+        "unit": "元/吨",
+        "status": "reported",
+        "source_url": "https://www.100ppi.com/news/detail-20261207-6594725.html"
+      },
+      {
+        "name": "电池级氢氧化锂年度最大值",
+        "value": 189000.0,
+        "unit": "元/吨",
+        "status": "reported",
+        "source_url": "https://www.100ppi.com/news/detail-20261207-6594725.html"
+      },
+      {
+        "name": "电池级氢氧化锂年度中位值",
+        "value": 132500.0,
+        "unit": "元/吨",
+        "status": "reported",
+        "source_url": "https://www.100ppi.com/news/detail-20261207-6594725.html"
+      },
+      {
+        "name": "电池级氢氧化锂年度平均值",
+        "value": 133626.05,
+        "unit": "元/吨",
+        "status": "reported",
+        "source_url": "https://www.100ppi.com/news/detail-20261207-6594725.html"
+      },
+      {
+        "name": "电池级氢氧化锂底位差",
+        "value": 1000.0,
+        "unit": "元/吨",
+        "status": "reported",
+        "source_url": "https://www.100ppi.com/news/detail-20261207-6594725.html"
+      },
+      {
+        "name": "电池级氢氧化锂均差",
+        "value": -1900.0,
+        "unit": "元/吨",
+        "status": "actual",
+        "source_url": "https://www.100ppi.com/news/detail-20261207-6600820.html"
+      },
+      {
+        "name": "电池级氢氧化锂10日均线",
+        "value": 77100.0,
+        "unit": "元/吨",
+        "status": "actual",
+        "source_url": "https://www.100ppi.com/news/detail-20261207-6600820.html"
+      },
+      {
+        "name": "电池级氢氧化锂20日均线",
+        "value": 79000.0,
+        "unit": "元/吨",
+        "status": "actual",
+        "source_url": "https://www.100ppi.com/news/detail-20261207-6600820.html"
+      },
+      {
+        "name": "巴西储能招标成交容量",
+        "value": 3.0,
+        "unit": "吉瓦",
+        "status": "reported",
+        "source_url": "https://www.pv-magazine.com/2026-12-07/brazils-storage-auctions-secure-3-gw-of-capacity-confirm-competitiveness-of-local-content/"
+      },
+      {
+        "name": "巴西储能中标价较热电折价",
+        "value": 67.0,
+        "unit": "百分比",
+        "status": "reported",
+        "source_url": "https://www.pv-magazine.com/2026-12-07/brazils-storage-auctions-secure-3-gw-of-capacity-confirm-competitiveness-of-local-content/"
+      },
+      {
+        "name": "巴西含本地含量成交容量占比",
+        "value": 72.5,
+        "unit": "百分比",
+        "status": "reported",
+        "source_url": "https://www.pv-magazine.com/2026-12-07/brazils-storage-auctions-secure-3-gw-of-capacity-confirm-competitiveness-of-local-content/"
+      },
+      {
+        "name": "巴拿马招标容量",
+        "value": 100.0,
+        "unit": "兆瓦",
+        "status": "reported",
+        "source_url": "https://www.pv-magazine.com/2026-12-07/panama-plans-100-mw-renewable-energy-auction-with-mandatory-storage/"
+      },
+      {
+        "name": "巴拿马强制配储时长下限",
+        "value": 4.0,
+        "unit": "小时",
+        "status": "reported",
+        "source_url": "https://www.pv-magazine.com/2026-12-07/panama-plans-100-mw-renewable-energy-auction-with-mandatory-storage/"
+      },
+      {
+        "name": "巴拿马强制配储时长上限",
+        "value": 6.0,
+        "unit": "小时",
+        "status": "reported",
+        "source_url": "https://www.pv-magazine.com/2026-12-07/panama-plans-100-mw-renewable-energy-auction-with-mandatory-storage/"
+      },
+      {
+        "name": "LG新能源全球停产工厂数",
+        "value": 15.0,
+        "unit": "座",
+        "status": "reported",
+        "source_url": "https://www.pv-magazine.com/2026-12-07/lg-energy-solution-partly-resumes-battery-production-after-cyberattack/"
+      },
+      {
+        "name": "LG新能源已恢复工厂数",
+        "value": 7.0,
+        "unit": "座",
+        "status": "reported",
+        "source_url": "https://www.pv-magazine.com/2026-12-07/lg-energy-solution-partly-resumes-battery-production-after-cyberattack/"
+      },
+      {
+        "name": "Vestas股价单日跌幅",
+        "value": 34.0,
+        "unit": "百分比",
+        "status": "reported",
+        "source_url": "https://reneweconomy.com.au/blade-breaks-at-worlds-most-ecological-offshore-wind-farm/"
+      },
+      {
+        "name": "Hollandse Kust West 电场容量",
+        "value": 760.0,
+        "unit": "兆瓦",
+        "status": "reported",
+        "source_url": "https://reneweconomy.com.au/blade-breaks-at-worlds-most-ecological-offshore-wind-farm/"
+      },
+      {
+        "name": "Hollandse Kust West 机组台数",
+        "value": 52.0,
+        "unit": "台",
+        "status": "reported",
+        "source_url": "https://reneweconomy.com.au/blade-breaks-at-worlds-most-ecological-offshore-wind-farm/"
+      },
+      {
+        "name": "V236 单机容量",
+        "value": 15.0,
+        "unit": "兆瓦",
+        "status": "reported",
+        "source_url": "https://reneweconomy.com.au/blade-breaks-at-worlds-most-ecological-offshore-wind-farm/"
+      },
+      {
+        "name": "江苏11月发电类许可办理量",
+        "value": 30.0,
+        "unit": "件",
+        "status": "reported",
+        "source_url": "https://jsb.nea.gov.cn/dtyw/jgdt/202612/t20261207_313814.html"
+      },
+      {
+        "name": "江苏11月新增许可机组台数",
+        "value": 49.0,
+        "unit": "台",
+        "status": "reported",
+        "source_url": "https://jsb.nea.gov.cn/dtyw/jgdt/202612/t20261207_313814.html"
+      },
+      {
+        "name": "江苏11月新增许可机组容量",
+        "value": 241.4,
+        "unit": "兆瓦",
+        "status": "reported",
+        "source_url": "https://jsb.nea.gov.cn/dtyw/jgdt/202612/t20261207_313814.html"
+      },
+      {
+        "name": "江苏年度电力业务许可办理量",
+        "value": 397.0,
+        "unit": "件",
+        "status": "reported",
+        "source_url": "https://jsb.nea.gov.cn/dtyw/jgdt/202612/t20261207_313814.html"
+      },
+      {
+        "name": "江苏年度新增光伏许可容量",
+        "value": 7301.581,
+        "unit": "兆瓦",
+        "status": "reported",
+        "source_url": "https://jsb.nea.gov.cn/dtyw/jgdt/202612/t20261207_313814.html"
+      },
+      {
+        "name": "江苏年度新增火电许可容量",
+        "value": 9129.88,
+        "unit": "兆瓦",
+        "status": "reported",
+        "source_url": "https://jsb.nea.gov.cn/dtyw/jgdt/202612/t20261207_313814.html"
+      },
+      {
+        "name": "江苏持证企业总数",
+        "value": 947.0,
+        "unit": "家",
+        "status": "reported",
+        "source_url": "https://jsb.nea.gov.cn/dtyw/jgdt/202612/t20261207_313814.html"
+      }
+    ],
+    "sources": {
+      "policy": [
+        {
+          "title": "南方能源监管局指导推进百色区域电网合规整改 助力妥善解决历史遗留问题",
+          "summary": "南方监管局与广西能源局、百色市政府座谈，沟通整改路径与时间节点。要求包括厂网分开、统一调度、融入全国统一大市场与适配绿色转型。参会含百色能源集团与新铝电力公司。座谈日期原文记为近日，未披露。",
+          "url": "https://nfj.nea.gov.cn/xwzx/jgdt/202612/t20261207_313781.html",
+          "published": "2026-12-07",
+          "source": "国家能源局南方监管局",
+          "primary": true
+        },
+        {
+          "title": "西北能源监管局观摩指导国网青海省电力公司2026年迎峰度冬暨极端天气电力保供联合反事故演习",
+          "summary": "页面发布于 12 月 7 日 16:43，演习在 12 月 3 日举行。科目含现货市场技术支持系统核心服务器崩溃、海西风电大面积脱网叠加覆冰污闪、末端电网交流线路跳闸，检验熔断中止与重启流程。",
+          "url": "https://xbj.nea.gov.cn/dtyw/jgdt/202612/t20261207_313830.html",
+          "published": "2026-12-07",
+          "source": "国家能源局西北监管局",
+          "primary": true
+        },
+        {
+          "title": "江苏省2026年11月份电力业务许可情况",
+          "summary": "江苏能源监管办发布。11 月办理发电类许可 30 件，新增许可机组 49 台、241.4 兆瓦，全部为光伏。截至 11 月 30 日年度办理 397 件，新增发电装机 3330 台、18060.061 兆瓦，持证企业 947 家。表内单位为兆瓦。",
+          "url": "https://jsb.nea.gov.cn/dtyw/jgdt/202612/t20261207_313814.html",
+          "published": "2026-12-07",
+          "source": "国家能源局江苏监管办公室",
+          "primary": true
+        },
+        {
+          "title": "China imposes stricter grid connection deadlines for renewables",
+          "summary": "pv magazine 12 月 7 日报道中国新规自 2027 年 1 月 1 日起施行，为新能源与储能设定强制接入时限，要求电网企业出资建设接入设施并提供无歧视接入。报道未披露文件名称与发文机关。",
+          "url": "https://www.pv-magazine.com/2026-12-07/china-imposes-stricter-grid-connection-deadlines-for-renewables/",
+          "published": "2026-12-07",
+          "source": "pv magazine",
+          "primary": true
+        }
+      ],
+      "market": [
+        {
+          "title": "12月7日生意社氢氧化锂(电池级)基准价为77000.00元/吨",
+          "summary": "生意社 12 月 7 日 08:30 发布。基准价 77000.00 元/吨，日涨 0.00%，较本月初 76000.00 元/吨上涨 1.32%。年度区间 76000.00 至 189000.00 元，中位值 132500 元，平均值 133626.05 元，一年位置为低位。",
+          "url": "https://www.100ppi.com/news/detail-20261207-6594725.html",
+          "published": "2026-12-07",
+          "source": "生意社",
+          "primary": true
+        },
+        {
+          "title": "生意社氢氧化锂(电池级)12月7日均差继续负向缩小为-1900.00元/吨",
+          "summary": "生意社 12 月 7 日 18:15 发布。均差等于 10 日均线减 20 日均线，读数 -1900.00 元/吨，由 77100.00 元减 79000.00 元得到。方向为负向缩小。均差不是成交价。",
+          "url": "https://www.100ppi.com/news/detail-20261207-6600820.html",
+          "published": "2026-12-07",
+          "source": "生意社",
+          "primary": true
+        },
+        {
+          "title": "Brazil's storage auctions secure 3 GW of capacity, confirm competitiveness of local content",
+          "summary": "pv magazine 12 月 7 日报道，巴西前两次电池储能招标成交 3 吉瓦，价格较 3 月热电合同低约 67%，含本地含量容量占 72.5%。分轮结果与中标主体未披露。",
+          "url": "https://www.pv-magazine.com/2026-12-07/brazils-storage-auctions-secure-3-gw-of-capacity-confirm-competitiveness-of-local-content/",
+          "published": "2026-12-07",
+          "source": "pv magazine",
+          "primary": true
+        },
+        {
+          "title": "Panama plans 100 MW renewable energy auction with mandatory storage",
+          "summary": "pv magazine 12 月 7 日报道，巴拿马国家能源部要求国有电网运营商 ETESA 准备 100 兆瓦可再生能源招标，配套 4 至 6 小时储能，供电自 2031 年 1 月开始。",
+          "url": "https://www.pv-magazine.com/2026-12-07/panama-plans-100-mw-renewable-energy-auction-with-mandatory-storage/",
+          "published": "2026-12-07",
+          "source": "pv magazine",
+          "primary": true
+        },
+        {
+          "title": "\"Landmark moment\": AEMO finally turns to demand rather than supply as consumers rush to electrify",
+          "summary": "Renew Economy 报道 AEMO 发布首份需求侧机遇声明草案，覆盖居民、工业、电动卡车与数据中心负荷。终版定于 2027 年 7 月前提交。页面时间戳为 12 月 7 日 13:01 UTC，正文称周二发布，按东部时间记为 12 月 8 日。",
+          "url": "https://reneweconomy.com.au/landmark-moment-aemo-finally-turns-to-demand-rather-than-supply-as-consumers-rush-to-electrify/",
+          "published": "2026-12-08",
+          "source": "Renew Economy",
+          "primary": true
+        }
+      ],
+      "competitors": [
+        {
+          "title": "LG Energy Solution partly resumes battery production after cyberattack",
+          "summary": "pv magazine 12 月 7 日报道，LG 新能源因 12 月 6 日发现的网络攻击关停全球工厂，15 座中恢复 7 座。受影响产线、客户与恢复时间表未披露。",
+          "url": "https://www.pv-magazine.com/2026-12-07/lg-energy-solution-partly-resumes-battery-production-after-cyberattack/",
+          "published": "2026-12-07",
+          "source": "pv magazine",
+          "primary": true
+        },
+        {
+          "title": "Vestas shares plunge after blade breaks at world's \"most ecological\" offshore wind farm",
+          "summary": "Renew Economy 12 月 7 日报道，Vestas 在 12 月 6 日宣布 Hollandse Kust West 一台 V236-15.0 兆瓦机组发生叶片事故，股价单日跌 34%。电场 760 兆瓦，上月完成第 52 台安装，为数月内第二起同型事故。",
+          "url": "https://reneweconomy.com.au/blade-breaks-at-worlds-most-ecological-offshore-wind-farm/",
+          "published": "2026-12-07",
+          "source": "Renew Economy",
+          "primary": true
+        }
+      ]
+    },
+    "search_text": "本期主线是故障单位与定价单位同步变大。一次网络攻击让 LG 新能源 15 座工厂离线，12 月 7 日恢复 7 座。青海演习把现货市场技术支持系统核心服务器崩溃设为科目。中国新规给新能源接入设定时限，巴西首次储能招标成交 3 吉瓦。电池级氢氧化锂基准价停在 77000 元/吨，位于一年内低位。\n2026-12-08 共 11 条一手来源，政策四条、市场五条、竞对两条。主线为故障单位与定价单位同步变大。政策端含南方能源监管局百色整改、西北能源监管局青海演习、江苏 11 月许可数据与新能源接入时限报道。市场端含电池级氢氧化锂基准价与均差、巴西与巴拿马储能招标、AEMO 首份需求侧机遇声明。竞对端含 LG 新能源恢复进度与 Vestas 叶片事故。演习事件日、页面发布日与报价基准日已在正文分别标注。\n# Energy Intelligence · 读懂能源变化 — 2026-12-08 能源日报\n\n日期：2026-12-08（周二，Asia/Shanghai）。本期 11 条一手来源，10 条发布于 2026-12-07，1 条发布于 2026-12-08。含政策四条、市场五条、竞对两条。今日为周二，只出日报。\n\n口径边界：\n\n- 国家能源局本部能源要闻最新为 12 月 4 日，本期政策取自区域监管局 12 月 7 日发布原文。\n- 青海演习页面发布于 12 月 7 日 16:43，演习举行日为 12 月 3 日。两个日期分别标注。\n- 百色页面以\"近日\"表述座谈时间，具体日期未披露。本期不推定座谈日期。\n- 江苏许可表单位为兆瓦。241.4 为兆瓦读数，不是万千瓦。\n- 生意社 12 月 4 日电池级氢氧化锂基准价与 12 月 7 日口径不自洽。本期不引用该读数。\n- 均差等于 10 日均线减 20 日均线，不是现货成交价，也不是期货结算价。\n- pv magazine 的巴西与巴拿马数字来自其 12 月 7 日报道。两国招标机构原文未取得。\n- AEMO 页面时间戳为 12 月 7 日 13:01 UTC，正文称周二发布，按东部时间记为 12 月 8 日。\n- 全国碳市场 12 月 7 日行情在可核验渠道未取得，最新仍为 12 月 4 日。上期已收录碳配额与 CCER 报价。\n- 上市公司 12 月 8 日早间公告在本期生成时点尚未汇总，本期竞对为海外两条。\n\n## Today's Thesis 今日论点\n\n本期主线是故障单位与定价单位同步变大。一次网络攻击让 LG 新能源 15 座工厂离线，12 月 7 日恢复 7 座。青海演习把现货市场核心服务器崩溃设为科目。中国新规给新能源接入设定时限，巴西首次储能招标成交 3 吉瓦。电池级氢氧化锂基准价停在 77000 元/吨，位于一年内低位。\n\n## Executive Summary 今日摘要\n\n风险计量对象从设备抬到系统。LG 新能源 12 月 6 日发现网络攻击，全球 15 座电池工厂离线，12 月 7 日恢复 7 座。青海在 12 月 3 日演练电力现货市场技术支持系统核心服务器崩溃。百色区域电网被要求把电网运营职能剥离到独立法人。\n\n规则开始按可用时段与接入时限定价。巴西前两次储能招标成交 3 吉瓦，报价较 3 月热电合同低约 67%。含本地含量的容量占 72.5%。巴拿马规划 100 兆瓦招标，强制配 4 至 6 小时储能。\n\n国内许可数据给出结构读数。江苏 11 月新增许可机组 49 台、容量 241.4 兆瓦，全部为光伏。年度新增光伏 3106 台对应 7301.581 兆瓦。\n\n商品端氢氧化锂停在低位。基准价 77000.00 元/吨，10 日均线 77100.00 元，20 日均线 79000.00 元，均差收窄至 -1900.00 元。\n\n## Policy Daily 政策日报\n\n**百色区域电网被要求完成厂网分开。** [南方能源监管局](https://nfj.nea.gov.cn/xwzx/jgdt/202612/t20261207_313781.html) 12 月 7 日发布座谈消息。座谈与广西壮族自治区能源局、百色市人民政府举行。双方沟通整改路径与时间节点。整改要求共四项。\n\n一是严格落实厂网分开，把电网运营职能剥离至独立法人主体，杜绝违规持有发电资产。二是严格执行统一调度，区域电网纳入统一调度体系，严禁独立封闭运行。三是融入全国统一大市场。四是适配绿色转型要求，满足双碳考核与新型电力系统建设。参会单位含百色市发展改革委、百色能源集团与新铝电力公司。\n\n**青海把现货系统崩溃列入演练科目。** [西北能源监管局](https://xbj.nea.gov.cn/dtyw/jgdt/202612/t20261207_313830.html) 12 月 7 日发布。演习在 12 月 3 日举行。\n\n演习设三类科目。第一类为现货市场技术支持系统核心服务器崩溃。第二类为海西地区风电大面积脱网叠加送出线路覆冰污闪。第三类为偏远末端电网重要交流线路故障跳闸。演练检验现货市场熔断中止及重启流程的实操性，并检验各级调度与厂站的协同处置能力。\n\n**江苏 11 月新增许可全部为光伏。** [江苏能源监管办](https://jsb.nea.gov.cn/dtyw/jgdt/202612/t20261207_313814.html) 12 月 7 日发布。11 月全省办理发电类电力业务许可 30 件，其中新申请 2 件、登记变更 19 件。新增许可机组 49 台、容量 241.4 兆瓦，全部为光伏。火电、风电、生物质、水电与光热的新增台数均为零。\n\n**中国为新能源接入设定时限。** [pv magazine](https://www.pv-magazine.com/2026-12-07/china-imposes-stricter-grid-connection-deadlines-for-renewables/) 12 月 7 日报道，新规自 2027 年 1 月 1 日起施行。规则为新能源与储能项目设定强制接入时限，并加强执行约束。电网企业需出资建设接入设施并提供无歧视接入。报道未披露文件名称与发文机关，本期以该报道为来源。\n\n## Market Daily 市场日报\n\n**氢氧化锂基准价停在年内低位。** [生意社基准价](https://www.100ppi.com/news/detail-20261207-6594725.html) 12 月 7 日 08:30 发布，电池级氢氧化锂基准价 77000.00 元/吨，日涨 0.00%，较本月初 76000.00 元/吨上涨 1.32%。统计区间为 2025 年 12 月 7 日至 2026 年 12 月 7 日。最小值 76000.00 元，最大值 189000.00 元，中位值 132500 元，平均值 133626.05 元。底位差 1000 元，顶位差 -112000 元，一年位置记为低位。\n\n**均差收窄到 1900 元以内。** [生意社均差](https://www.100ppi.com/news/detail-20261207-6600820.html) 12 月 7 日 18:15 发布，电池级氢氧化锂均差 -1900.00 元/吨，等于 10 日均线 77100.00 元减 20 日均线 79000.00 元。方向为负向缩小，按该指标口径读作跌速减缓。上期已收录 12 月 5 日电池级碳酸锂 10 日均线 86450 元/吨。本期氢氧化锂 10 日均线低 9350 元，两个读数的日期相差两个工作日。\n\n**巴西储能招标成交 3 吉瓦。** [pv magazine](https://www.pv-magazine.com/2026-12-07/brazils-storage-auctions-secure-3-gw-of-capacity-confirm-competitiveness-of-local-content/) 12 月 7 日报道，前两次电池储能招标成交 3 吉瓦功率容量。中标价格较 3 月签约的热电项目低约 67%。含本地含量的容量占成交总量的 72.5%，报道把该结果归因于优惠融资条件下的本土制造。分轮结果与中标主体未取得。\n\n**巴拿马把储能时长写进招标。** [pv magazine](https://www.pv-magazine.com/2026-12-07/panama-plans-100-mw-renewable-energy-auction-with-mandatory-storage/) 12 月 7 日报道，国家能源部要求国有电网运营商 ETESA 准备 100 兆瓦可再生能源招标。标的需配套 4 至 6 小时电池储能，供电自 2031 年 1 月开始。\n\n**AEMO 首次评估需求侧机会。** [Renew Economy](https://reneweconomy.com.au/landmark-moment-aemo-finally-turns-to-demand-rather-than-supply-as-consumers-rush-to-electrify/) 报道，澳大利亚能源市场运营商发布首份需求侧机遇声明草案。草案覆盖居民、工业、电动卡车与数据中心的负荷变化。终版定于 2027 年 7 月前提交。草案把能效与需求灵活性并列为减少新增投资的两条路径。\n\n## Competitor Watch 竞对观察\n\n**LG 新能源恢复 7 座工厂。** [pv magazine](https://www.pv-magazine.com/2026-12-07/lg-energy-solution-partly-resumes-battery-production-after-cyberattack/) 12 月 7 日报道，LG 新能源因 12 月 6 日发现的网络攻击关停全球工厂，截至报道时 15 座中恢复 7 座。报道未披露受影响产线、客户名单与恢复时间表。停摆范围决定正极与电解液订单的交付节奏，该量化数据本期未取得。\n\n**Vestas 股价单日跌 34%。** [Renew Economy](https://reneweconomy.com.au/blade-breaks-at-worlds-most-ecological-offshore-wind-farm/) 12 月 7 日报道。Vestas 在 12 月 6 日宣布一台 V236-15.0 兆瓦机组在荷兰 Hollandse Kust West 电场发生叶片事故。叶片断裂并有碎片落入水中。\n\n该电场容量 760 兆瓦，开发商 Ecowende 由壳牌、Eneco 与中部电力合资。该场上月完成第 52 台机组安装，投运安排在年底前。这是数月内第二起同型机组叶片事故。Vestas 已启动根因调查，未披露事故原因。\n\n## Signal Dashboard 信号看板\n\n| 指标 | 读数 | 口径 | 信号 |\n|---|---|---|---|\n| 电池级氢氧化锂基准价 | 77000.00 元/吨 | 12 月 7 日 | 距年内最小值 1000 元 |\n| 氢氧化锂 10 日均线 | 77100.00 元/吨 | 12 月 7 日 | 与基准价几乎重合 |\n| 氢氧化锂均差 | -1900.00 元/吨 | 12 月 7 日 | 负向缩小 |\n| LG 已恢复工厂 | 7 座 | 12 月 7 日 | 停产总数 15 座 |\n| Vestas 股价单日 | 34% | 12 月 7 日 | 第二起叶片事故 |\n| 巴西储能成交容量 | 3 吉瓦 | 12 月 7 日 | 价低热电 67% |\n| 江苏新增许可机组 | 49 台 | 11 月 | 全部为光伏 |\n\n## Deep Insight 深度洞察\n\n监管与企业的风险计量对象正在从单台设备转向共用系统。青海演习的假设对象不是线路或机组，而是现货市场技术支持系统的核心服务器。该系统一旦失效，出清与结算同时中断，因此演练科目是熔断中止与重启流程。LG 的案例给出产业侧对应物。15 座工厂分布在多国，共用同一套信息系统，一次攻击使全部产能同时离线。恢复按工厂计数，7 座与 8 座之间的差额直接决定订单排期。\n\n单一机型的集中度放大同一类后果。Vestas 的事故来自一台机组，市场反应作用在整个公司与 34% 的单日跌幅上。数月内两起同型事故把设计验证周期摆到项目层面。该电场刚完成安装，尚未全部投运，容量价值与保险条款的重定价都要等根因结论。\n\n与此对照，采购规则开始按可用时段付费。巴西招标把功率容量与本地含量分开计分，成交价的折价幅度按热电合同为基准。巴拿马直接把 4 至 6 小时写进标的，持续时间成为资格条款。两个案例的共通点是不再只为能量付费，而是为可用时段与结构条件付费。\n\n中国的两项动作指向同一处链条调整。百色要求把电网运营职能剥离到独立法人，并纳入统一调度。这一步处理的是区域电网的产权与调度边界。新能源接入新规把接入工程投资移到电网侧，并给项目设定强制时限。前者管运行主体，后者管并网节奏，两者共同压缩从核准到送电的时间不确定性。\n\n许可数据给出这条链条的月度读数。江苏 11 月新增 49 台机组全部为光伏，容量 241.4 兆瓦，单台平均约 4.9 兆瓦。年度新增光伏 3106 台对应 7301.581 兆瓦，单台平均约 2.35 兆瓦。火电 23 台对应 9129.88 兆瓦，单台平均约 397 兆瓦。项目在数量上以分布式为主，容量集中在少数大型机组，许可统计的两者比例相差约三个数量级。\n\n价格读数提供另一条线索。氢氧化锂 10 日均线 77100 元与基准价 77000 元几乎重合，20 日均线仍高出 2000 元。近端价格停止下移，长端均值仍在上方。上期已收录的电池级碳酸锂 10 日均线为 86450 元，氢氧化锂低 9350 元。这一相对位置与常见的氢氧化物溢价相反，指向正极配方结构对两种锂盐需求的分化。\n\n## Tomorrow Watch 明日观察\n\n1. **恢复进度** 核对 LG 新能源 12 月 8 日披露的工厂数量与订单影响。\n2. **碳市场补数** 取 12 月 7 日与 12 月 8 日配额及 CCER 成交均价，确认渠道更新时间。\n3. **接入新规原文** 检索 2027 年 1 月 1 日施行文件的发文机关与适用范围。\n4. **演习结论** 跟踪西北能源监管局是否公布现货市场熔断中止流程的评估结果。\n5. **江苏 12 月许可** 观察新增机组是否继续集中于光伏，火电与风电台数是否回升。\n6. **DSOO 反馈期** 记录 AEMO 需求侧声明的截止日与反馈主体。\n\n## One Chart 一图\n\n![电池级氢氧化锂基准价与一年内区间](assets/chart.svg)\n\n图中四条读数取自生意社 12 月 7 日基准价页面，单位为元/吨。当日基准价比月初读数高 1000 元，比年度中位值低 55500 元，比年度最大值低 112000 元。口径为生意社基准价模型值，不含成交价与升贴水。年度统计区间为 2025 年 12 月 7 日至 2026 年 12 月 7 日。\n\n## Quote of the Day 今日引述\n\n> \"For too long, Australia has focused overwhelmingly on how to build more energy supply, without giving enough attention to how energy can be used more efficiently and flexibly.\"\n> — Jeremy Sung，能源效率理事会政策主管。本句出自 Renew Economy 关于澳大利亚首份需求侧机遇声明草案的报道，报道时间戳为 2026 年 12 月 7 日 13:01 UTC。\n\n中文译文：很长时间里，澳大利亚把注意力放在多建供给上，对如何更高效、更灵活地用电关注不足。译文与原文逐句对应。原句为该机构对草案的公开回应。\n\n## Action Items 行动清单\n\n1. **共用系统清单** 列出跨厂共用的信息与控制系统，标注各自的单点恢复时长。\n2. **停线条款核对** 检查采购协议中不可抗力条款是否覆盖网络攻击导致的停产。\n3. **接入投资重排** 按 2027 年 1 月 1 日时限重排在建项目的并网投资与里程碑。\n4. **调度合规自评** 对照厂网分开要求梳理发电资产持有与调度协议的边界。\n5. **机型集中度** 测算单一风机平台在设计冗余与保险费率上的敞口。\n6. **时长招标准备** 按 4 至 6 小时区间整理储能报价与衰减假设。\n7. **锂盐替换窗口** 用氢氧化锂低位对碳酸锂的价差复核配方切换成本。\n\n网络攻击 电力现货市场 厂网分开 统一调度 接入时限 储能招标 本地含量 强制配储 叶片事故 氢氧化锂 均差 电力业务许可 分布式光伏 AEMO 需求侧 数据中心 巴西 巴拿马 Vestas LG新能源"
+  },
+  {
+    "schema_version": 1,
     "date": "2026-12-07",
     "generated_at": "2026-12-07T10:45:18+08:00",
     "model": "Qoder",

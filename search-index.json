@@ -1,6 +1,268 @@
 [
   {
     "schema_version": 1,
+    "date": "2026-12-07",
+    "generated_at": "2026-12-07T10:45:18+08:00",
+    "model": "Qoder",
+    "mode": "model",
+    "thesis": "能源成本按可替代性分层：亚洲有煤可转，欧洲没有。澳大利亚户用电池补贴削减风险改变新增容量的到达速度。国内两项新标准把燃煤与煤化工合规边界扩到共处置与渣。",
+    "summary": "本期 9 条一手来源发布于 12 月 6 日。市场端记录东北亚现货气价站上 25 美元、亚洲 11 月进口 2265 万吨与美国枢纽 3.71 美元。政策端记录中国两项燃煤与煤化工污染控制标准通过、澳大利亚户用电池补贴面临提前削减。竞对端记录通用汽车制动余热供暖专利与特斯拉星链车主优惠。",
+    "relative_html": "2026/12/2026-12-07/Daily%20Intelligence.html",
+    "topics": [
+      "气价与可替代性",
+      "亚洲转煤",
+      "欧洲储气偏低",
+      "波斯湾液化天然气出港",
+      "东北亚现货指数",
+      "亨利枢纽价差",
+      "澳大利亚户用电池补贴",
+      "Cheaper Home Batteries",
+      "户侧储能容量价值",
+      "中期经济财政展望",
+      "Cyan Ventures 情景测算",
+      "德国加氢站流拍",
+      "氢能重卡退役",
+      "Resato 破产",
+      "ITM Power 收购",
+      "二手设备对手方",
+      "燃煤锅炉协同处置标准",
+      "煤化工气化渣标准",
+      "生态环境标准",
+      "生意社沥青均差",
+      "生意社白银均差",
+      "生意社玻璃均差",
+      "动力煤均差缺位",
+      "周末数据静默",
+      "通用汽车制动余热专利",
+      "电动车冬季续航",
+      "特斯拉星链车主优惠",
+      "碳市场休市"
+    ],
+    "quote": {
+      "english": "This would be the worst possible outcome at the worst possible time",
+      "speaker": "Heidi Lee Douglas，Solar Citizens 首席执行官。本句出自 Renew Economy 2026 年 12 月 6 日报道，针对澳大利亚户用电池补贴可能被提前削减。",
+      "chinese": "这是最坏的结果，也发生在最坏的时候。",
+      "source_url": "https://reneweconomy.com.au/worst-outcome-worst-time-early-cuts-to-battery-rebate-will-forgo-huge-bill-and-grid-savings-report-warns/"
+    },
+    "markets": [
+      {
+        "name": "东北亚液化天然气现货指数",
+        "value": 25.0,
+        "unit": "美元/百万英热",
+        "status": "12 月 6 日报道值，原文表述为 25 美元上方",
+        "source_url": "https://oilprice.com/Energy/Natural-Gas/Asia-Turns-to-Coal-as-Europe-Is-Forced-to-Buy-Expensive-LNG.html"
+      },
+      {
+        "name": "欧洲气价",
+        "value": 25.88,
+        "unit": "美元/百万英热",
+        "status": "12 月 4 日读数",
+        "source_url": "https://oilprice.com/Energy/Natural-Gas/Asia-Turns-to-Coal-as-Europe-Is-Forced-to-Buy-Expensive-LNG.html"
+      },
+      {
+        "name": "美国亨利枢纽天然气",
+        "value": 3.71,
+        "unit": "美元/百万英热",
+        "status": "与欧洲 12 月 4 日读数同期",
+        "source_url": "https://oilprice.com/Energy/Natural-Gas/Asia-Turns-to-Coal-as-Europe-Is-Forced-to-Buy-Expensive-LNG.html"
+      },
+      {
+        "name": "中东冲突前亚洲液化天然气价格",
+        "value": 11.0,
+        "unit": "美元/百万英热",
+        "status": "原文明确为低于 11 美元，图中取上限",
+        "source_url": "https://oilprice.com/Energy/Natural-Gas/Asia-Turns-to-Coal-as-Europe-Is-Forced-to-Buy-Expensive-LNG.html"
+      },
+      {
+        "name": "11 月初液化天然气峰值",
+        "value": 35.0,
+        "unit": "美元/百万英热",
+        "status": "原文表述为超过 35 美元",
+        "source_url": "https://oilprice.com/Energy/Natural-Gas/Asia-Turns-to-Coal-as-Europe-Is-Forced-to-Buy-Expensive-LNG.html"
+      },
+      {
+        "name": "5 月东北亚现货",
+        "value": 15.0,
+        "unit": "美元/百万英热",
+        "status": "原文表述为略高于 15 美元",
+        "source_url": "https://oilprice.com/Energy/Natural-Gas/Asia-Turns-to-Coal-as-Europe-Is-Forced-to-Buy-Expensive-LNG.html"
+      },
+      {
+        "name": "亚洲液化天然气进口量",
+        "value": 2265.0,
+        "unit": "万吨",
+        "status": "11 月，Kpler 数据",
+        "source_url": "https://oilprice.com/Energy/Natural-Gas/Asia-Turns-to-Coal-as-Europe-Is-Forced-to-Buy-Expensive-LNG.html"
+      },
+      {
+        "name": "波斯湾液化天然气月度出港",
+        "value": 281.0,
+        "unit": "万吨",
+        "status": "11 月，未回到战前水平",
+        "source_url": "https://oilprice.com/Energy/Natural-Gas/Asia-Turns-to-Coal-as-Europe-Is-Forced-to-Buy-Expensive-LNG.html"
+      },
+      {
+        "name": "澳大利亚户用电池计划规模",
+        "value": 72.0,
+        "unit": "亿澳元",
+        "status": "Cheaper Home Batteries 补贴总额",
+        "source_url": "https://reneweconomy.com.au/worst-outcome-worst-time-early-cuts-to-battery-rebate-will-forgo-huge-bill-and-grid-savings-report-warns/"
+      },
+      {
+        "name": "户用电池参与户数",
+        "value": 640000.0,
+        "unit": "户",
+        "status": "最新读数，10 月为 620000 户",
+        "source_url": "https://reneweconomy.com.au/worst-outcome-worst-time-early-cuts-to-battery-rebate-will-forgo-huge-bill-and-grid-savings-report-warns/"
+      },
+      {
+        "name": "户均年节省",
+        "value": 923.0,
+        "unit": "澳元",
+        "status": "含售电收入的下限值",
+        "source_url": "https://reneweconomy.com.au/worst-outcome-worst-time-early-cuts-to-battery-rebate-will-forgo-huge-bill-and-grid-savings-report-warns/"
+      },
+      {
+        "name": "澳大利亚户侧储能累计",
+        "value": 18.0,
+        "unit": "吉瓦时",
+        "status": "最新读数，10 月为 16.2 吉瓦时",
+        "source_url": "https://reneweconomy.com.au/worst-outcome-worst-time-early-cuts-to-battery-rebate-will-forgo-huge-bill-and-grid-savings-report-warns/"
+      },
+      {
+        "name": "户侧储能避免的批发成本",
+        "value": 9.88,
+        "unit": "亿澳元",
+        "status": "2025 年 7 月至 2026 年 10 月模型测算",
+        "source_url": "https://reneweconomy.com.au/worst-outcome-worst-time-early-cuts-to-battery-rebate-will-forgo-huge-bill-and-grid-savings-report-warns/"
+      },
+      {
+        "name": "取消补贴情景少装量",
+        "value": 43.0,
+        "unit": "万台",
+        "status": "Cyan Ventures 中枢估计，到 2030 年 7 月",
+        "source_url": "https://reneweconomy.com.au/worst-outcome-worst-time-early-cuts-to-battery-rebate-will-forgo-huge-bill-and-grid-savings-report-warns/"
+      },
+      {
+        "name": "ZVO 氢燃料垃圾车采购合同",
+        "value": 271.0,
+        "unit": "万欧元",
+        "status": "三辆车合计",
+        "source_url": "https://cleantechnica.com/2026-12-06/hydrogen-station-zero-bids-germany-disposal/"
+      },
+      {
+        "name": "沥青均差",
+        "value": 18.62,
+        "unit": "元/吨",
+        "status": "生意社 12 月 6 日，由正向扩大转为缩小",
+        "source_url": "https://www.100ppi.com/news/detail-20261206-6594308.html"
+      },
+      {
+        "name": "白银均差",
+        "value": 31.65,
+        "unit": "元/千克",
+        "status": "生意社 12 月 6 日，均线上穿",
+        "source_url": "https://www.100ppi.com/news/detail-20261206-6594301.html"
+      },
+      {
+        "name": "玻璃均差",
+        "value": 0.0,
+        "unit": "元/平方米",
+        "status": "生意社 12 月 6 日，均线上穿",
+        "source_url": "https://www.100ppi.com/news/detail-20261206-6594307.html"
+      },
+      {
+        "name": "电动车寒冷天气续航降幅",
+        "value": "N/A",
+        "unit": "百分比",
+        "status": "专利文本给出 30% 至 40% 区间，非实测",
+        "source_url": "https://electrek.co/2026-12-06/new-gm-patent-extends-winter-range-by-using-brakes-to-heat-the-cabin/"
+      }
+    ],
+    "sources": {
+      "policy": [
+        {
+          "title": "生态环境部一周要闻（11.29—12.5）",
+          "summary": "生态环境部 12 月 6 日发布一周要闻，收录 12 月 3 日部常务会议结果。会议审议并原则通过《燃煤锅炉协同处理固体废物污染控制标准》与《煤化工气化渣污染控制标准》，同批还包括《生态环境监测标准工作方案（2026—2028 年）》与第四届中国生态文明奖建议名单。部长黄润秋主持，党组书记孙金龙出席。原文未披露两项标准的实施日期、适用范围与限值。",
+          "url": "https://www.mee.gov.cn/ywdt/hjywnews/202612/t20261206_1188869.shtml",
+          "published": "2026-12-06",
+          "source": "中华人民共和国生态环境部",
+          "primary": true
+        },
+        {
+          "title": "\"Worst outcome, worst time:\" Early cuts to battery rebate will forgo huge bill and grid savings, report warns",
+          "summary": "Renew Economy 12 月 6 日报道，澳大利亚中期经济财政展望下周提交，Cheaper Home Batteries 计划存在提前削减风险。计划规模 72 亿澳元，10 月参与 62 万户、最新超过 64 万户，户均年节省超过 923 澳元。户侧储能累计 16.2 吉瓦时、最新超过 18 吉瓦时。2025 年 7 月至 2026 年 10 月晚峰推迟为批发环节避免 9.88 亿澳元成本。Cyan Ventures 受智能能源理事会与 Solar Citizens 委托测算，若 1 月 1 日起完全取消补贴，到 2030 年 7 月少装 43 万台，区间 19.1 万台至 78 万台，2030 年前户侧储能少三成。页面署名日期为 12 月 7 日，结构化发布时间为 2026-12-06T13:01Z。",
+          "url": "https://reneweconomy.com.au/worst-outcome-worst-time-early-cuts-to-battery-rebate-will-forgo-huge-bill-and-grid-savings-report-warns/",
+          "published": "2026-12-06",
+          "source": "Renew Economy",
+          "primary": true
+        }
+      ],
+      "market": [
+        {
+          "title": "Asia Turns to Coal as Europe Is Forced to Buy Expensive LNG",
+          "summary": "OilPrice 12 月 6 日分析。援引 Kpler 数据，11 月亚洲液化天然气进口 2265 万吨，10 月 2288 万吨，去年 11 月 2275 万吨。东北亚现货在 25 美元/百万英热上方，11 月初峰值超过 35 美元，5 月约 15 美元，中东冲突前不足 11 美元。欧洲 12 月 4 日气价 25.88 美元，亨利枢纽 3.71 美元。波斯湾月度出港从战前接近 700 万吨降至 4 月 6 万吨，11 月回升到 281 万吨。作者为 Irina Slav，观点为欧洲缺乏回煤条件、冬季采购继续托底气价。",
+          "url": "https://oilprice.com/Energy/Natural-Gas/Asia-Turns-to-Coal-as-Europe-Is-Forced-to-Buy-Expensive-LNG.html",
+          "published": "2026-12-06",
+          "source": "OilPrice.com",
+          "primary": true
+        },
+        {
+          "title": "A Working Hydrogen Station Drew Zero Bids. Germany's Hydrogen Truck Exit",
+          "summary": "CleanTechnica 12 月 6 日报道德国石勒苏益格 Holstein 地方公用联合体 ZVO 的在营商用加氢站拍卖无人出价。三辆氢燃料电池垃圾车采购合同 271 万欧元，联邦资助约 226 万欧元，于 2026 年 3 月 31 日退役，投用约两年。ZVO 另投约 100 万欧元把上装迁移到电池电动底盘。设备为 Resato FOS700 700 巴机型。Resato 于 10 月 20 日破产，ITM Power 于 11 月 27 日以 300 万欧元取得技术、库存与知识产权，未承接客户合同与保修责任。文章为 Michael Barnard 的分析稿，退出成本与二手市场判断含作者观点。",
+          "url": "https://cleantechnica.com/2026-12-06/hydrogen-station-zero-bids-germany-disposal/",
+          "published": "2026-12-06",
+          "source": "CleanTechnica",
+          "primary": true
+        },
+        {
+          "title": "生意社沥青12月6日均差为18.62元/吨 由正向扩大转为缩小",
+          "summary": "生意社 12 月 6 日 18:11 发布。沥青 10 日均线减 20 日均线的均差为 18.62 元/吨，方向由正向扩大转为缩小。该读数为均线差值，不是当日现货成交价。",
+          "url": "https://www.100ppi.com/news/detail-20261206-6594308.html",
+          "published": "2026-12-06",
+          "source": "生意社",
+          "primary": true
+        },
+        {
+          "title": "生意社白银12月6日均线上穿 均差为31.65元/千克",
+          "summary": "生意社 12 月 6 日 18:11 发布。白银均线上穿，均差 31.65 元/千克。白银为光伏银浆主料，该读数反映短期价格动能，不是成交价。",
+          "url": "https://www.100ppi.com/news/detail-20261206-6594301.html",
+          "published": "2026-12-06",
+          "source": "生意社",
+          "primary": true
+        },
+        {
+          "title": "生意社玻璃12月6日均线上穿 均差为0.00元/平方米",
+          "summary": "生意社 12 月 6 日 18:11 发布。玻璃均线上穿，均差 0.00 元/平方米，短期均线收敛。当日动力煤、焦炭、原油与液化天然气无均差更新。",
+          "url": "https://www.100ppi.com/news/detail-20261206-6594307.html",
+          "published": "2026-12-06",
+          "source": "生意社",
+          "primary": true
+        }
+      ],
+      "competitors": [
+        {
+          "title": "New GM patent extends winter range by using brakes to heat the cabin",
+          "summary": "Electrek 报道通用汽车美国专利 US20260364997A1，名称为电动车车厢制动余热供暖，去年 5 月申请、11 月 19 日授权。方案用风机把制动片加热后的空气经软管送入车厢，用于补充电阻加热。专利文本称寒冷天气续航可能下降 30% 至 40%。单踏板驾驶与高速通勤场景制动热量有限，专利建议在制热时关闭部分动能回收。页面结构化发布时间为 2026-12-07T00:45Z，网址路径为 12 月 6 日。",
+          "url": "https://electrek.co/2026-12-06/new-gm-patent-extends-winter-range-by-using-brakes-to-heat-the-cabin/",
+          "published": "2026-12-06",
+          "source": "Electrek",
+          "primary": true
+        },
+        {
+          "title": "Tesla now markets SpaceX's Starlink to owners with a $99 Mini deal",
+          "summary": "Electrek 12 月 6 日报道，特斯拉向车主推送星链 Mini 优惠，价格 99 美元并含 Roam 首个免费月，加拿大区 149 加元。适配器 45 美元、运费 20 美元。星链早在 11 月 24 日已把 Mini 从 249 美元降至 99 美元。免费月之后 Roam 定价为 55 美元 100GB、80 美元 300GB、175 美元不限量。报道称推送时间在特斯拉董事会与太空探索技术公司并购谈判期间，并购尚未完成。",
+          "url": "https://electrek.co/2026-12-06/tesla-spacex-starlink-mini-owner-offer/",
+          "published": "2026-12-06",
+          "source": "Electrek",
+          "primary": true
+        }
+      ]
+    },
+    "search_text": "2026-12-07 能源成本按可替代性分层：亚洲有煤可转，欧洲没有。澳大利亚户用电池补贴削减风险改变新增容量的到达速度。国内两项新标准把燃煤与煤化工合规边界扩到共处置与渣。 气价与可替代性 亚洲转煤 欧洲储气偏低 波斯湾液化天然气出港 东北亚现货指数 亨利枢纽价差 澳大利亚户用电池补贴 Cheaper Home Batteries 户侧储能容量价值 中期经济财政展望 Cyan Ventures 情景测算 德国加氢站流拍 氢能重卡退役 Resato 破产 ITM Power 收购 二手设备对手方 燃煤锅炉协同处置标准 煤化工气化渣标准 生态环境标准 生意社沥青均差 生意社白银均差 生意社玻璃均差 动力煤均差缺位 周末数据静默 通用汽车制动余热专利 电动车冬季续航 特斯拉星链车主优惠 碳市场休市 东北亚现货 25 美元/百万英热 欧洲 25.88 亨利枢纽 3.71 亚洲进口 2265 万吨 澳大利亚户用电池补贴 72 亿澳元 640000 户 18 吉瓦时 9.88 亿澳元 少装 43 万台 ZVO 加氢站 流拍 271 万欧元 ITM Power 300 万欧元 生意社 沥青 18.62 元/吨 白银 31.65 元/千克 玻璃 0.00 元/平方米 通用汽车 US20260364997A1 特斯拉 星链 99 美元"
+  },
+  {
+    "schema_version": 1,
     "date": "2026-12-06",
     "generated_at": "2026-12-06T07:34:51+08:00",
     "model": "Qoder",

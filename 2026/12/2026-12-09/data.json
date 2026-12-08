@@ -1,0 +1,457 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-09",
+  "generated_at": "2026-12-09T07:32:57+08:00",
+  "model": "Qoder",
+  "mode": "model",
+  "thesis": "本期主线是气电的时段正在被电池拿走。江苏 11 月发电用气同比下降 51.5%，城市燃气只降 0.3%。澳大利亚 11 月 NEM 气电 446 吉瓦时，为同月最低。负电价小时从 1218 降至 499。风光少发 3%，气电没有承接缺口。电池改变的是时段分配，燃料需求随之同步下移。",
+  "summary": "本期 11 条一手来源，10 条发布于 12 月 8 日。江苏 11 月发电用气同比下降 51.5%，城市燃气降 0.3%，累计发电用气降 30.8%。澳大利亚 NEM 11 月气电 446 吉瓦时创同月最低，负电价小时从 1218 降至 499。北领地十年规划测算光储价格约为燃气发电一半。电池级六氟磷酸锂基准价 72250.00 元/吨等于一年最小值，均差缩小 12.50 元。CEA 收盘 91.07 元/吨，CCER 均价 90.00 元/吨，大宗折价 4.45 元。甘肃印发供电服务监管意见书，12398 热线 11 月派发甘肃投诉工单 37 件。",
+  "relative_html": "2026/12/2026-12-09/Daily%20Intelligence.html",
+  "topics": [
+    "天然气发电",
+    "发电用气",
+    "城市燃气",
+    "江苏",
+    "气电出力",
+    "负电价",
+    "电池储能",
+    "同步调相机",
+    "北领地",
+    "度电成本",
+    "六氟磷酸锂",
+    "基准价",
+    "均差",
+    "全国碳市场",
+    "CEA",
+    "CCER",
+    "大宗协议",
+    "监管意见书",
+    "12398热线",
+    "供电质量",
+    "监测数据造假",
+    "Fluence",
+    "Ampyr",
+    "Tesla",
+    "FSD"
+  ],
+  "quote": {
+    "english": "Hours of negative prices are continuing to plummet as utility battery capacity continues to increase.",
+    "speaker": "David Dixon，Rystad Energy 高级分析师",
+    "chinese": "负电价小时数正在继续减少，因为公用事业电池容量在继续增加。译文按原文语序拆分，plummet 处理为减少。",
+    "source_url": "https://reneweconomy.com.au/gas-generation-hits-new-monthly-low-as-batteries-step-in-to-fill-the-renewable-gaps/"
+  },
+  "markets": [
+    {
+      "name": "江苏11月管道天然气供应总量",
+      "value": 23.3,
+      "unit": "亿方",
+      "status": "reported",
+      "source_url": "https://jsb.nea.gov.cn/dtyw/jgdt/202612/t20261208_313885.html"
+    },
+    {
+      "name": "江苏11月三大油管道天然气供应量",
+      "value": 215690.0,
+      "unit": "万方",
+      "status": "estimate",
+      "source_url": "https://jsb.nea.gov.cn/dtyw/jgdt/202612/t20261208_313885.html"
+    },
+    {
+      "name": "江苏11月城市燃气用气量",
+      "value": 163830.0,
+      "unit": "万方",
+      "status": "reported",
+      "source_url": "https://jsb.nea.gov.cn/dtyw/jgdt/202612/t20261208_313885.html"
+    },
+    {
+      "name": "江苏11月发电用气量",
+      "value": 36265.0,
+      "unit": "万方",
+      "status": "reported",
+      "source_url": "https://jsb.nea.gov.cn/dtyw/jgdt/202612/t20261208_313885.html"
+    },
+    {
+      "name": "江苏11月直供工业用气量",
+      "value": 15595.0,
+      "unit": "万方",
+      "status": "reported",
+      "source_url": "https://jsb.nea.gov.cn/dtyw/jgdt/202612/t20261208_313885.html"
+    },
+    {
+      "name": "江苏11月三大油供应量同比降幅",
+      "value": 15.2,
+      "unit": "百分比",
+      "status": "reported",
+      "source_url": "https://jsb.nea.gov.cn/dtyw/jgdt/202612/t20261208_313885.html"
+    },
+    {
+      "name": "江苏11月发电用气同比降幅",
+      "value": 51.5,
+      "unit": "百分比",
+      "status": "reported",
+      "source_url": "https://jsb.nea.gov.cn/dtyw/jgdt/202612/t20261208_313885.html"
+    },
+    {
+      "name": "江苏11月城市燃气同比降幅",
+      "value": 0.3,
+      "unit": "百分比",
+      "status": "reported",
+      "source_url": "https://jsb.nea.gov.cn/dtyw/jgdt/202612/t20261208_313885.html"
+    },
+    {
+      "name": "江苏11月直供工业同比涨幅",
+      "value": 1.3,
+      "unit": "百分比",
+      "status": "reported",
+      "source_url": "https://jsb.nea.gov.cn/dtyw/jgdt/202612/t20261208_313885.html"
+    },
+    {
+      "name": "江苏1至11月管道天然气供应总量",
+      "value": 269.8,
+      "unit": "亿方",
+      "status": "reported",
+      "source_url": "https://jsb.nea.gov.cn/dtyw/jgdt/202612/t20261208_313885.html"
+    },
+    {
+      "name": "江苏1至11月三大油供应量",
+      "value": 253.2,
+      "unit": "亿方",
+      "status": "reported",
+      "source_url": "https://jsb.nea.gov.cn/dtyw/jgdt/202612/t20261208_313885.html"
+    },
+    {
+      "name": "江苏1至11月累计发电用气量",
+      "value": 672431.0,
+      "unit": "万方",
+      "status": "reported",
+      "source_url": "https://jsb.nea.gov.cn/dtyw/jgdt/202612/t20261208_313885.html"
+    },
+    {
+      "name": "江苏1至11月累计城市燃气用量",
+      "value": 1712750.0,
+      "unit": "万方",
+      "status": "reported",
+      "source_url": "https://jsb.nea.gov.cn/dtyw/jgdt/202612/t20261208_313885.html"
+    },
+    {
+      "name": "江苏1至11月累计直供工业用量",
+      "value": 147304.0,
+      "unit": "万方",
+      "status": "reported",
+      "source_url": "https://jsb.nea.gov.cn/dtyw/jgdt/202612/t20261208_313885.html"
+    },
+    {
+      "name": "江苏1至11月累计发电用气同比降幅",
+      "value": 30.8,
+      "unit": "百分比",
+      "status": "reported",
+      "source_url": "https://jsb.nea.gov.cn/dtyw/jgdt/202612/t20261208_313885.html"
+    },
+    {
+      "name": "甘肃11月12398派发投诉工单数",
+      "value": 37.0,
+      "unit": "件",
+      "status": "reported",
+      "source_url": "https://gsb.nea.gov.cn/dtyw/jgdt/202612/t20261208_313860.html"
+    },
+    {
+      "name": "甘肃11月办结投诉数",
+      "value": 40.0,
+      "unit": "件",
+      "status": "reported",
+      "source_url": "https://gsb.nea.gov.cn/dtyw/jgdt/202612/t20261208_313860.html"
+    },
+    {
+      "name": "甘肃11月投诉申诉率",
+      "value": 2.5,
+      "unit": "百分比",
+      "status": "reported",
+      "source_url": "https://gsb.nea.gov.cn/dtyw/jgdt/202612/t20261208_313860.html"
+    },
+    {
+      "name": "电池级六氟磷酸锂基准价",
+      "value": 72250.0,
+      "unit": "元/吨",
+      "status": "actual",
+      "source_url": "https://www.100ppi.com/news/detail-20261208-6601279.html"
+    },
+    {
+      "name": "电池级六氟磷酸锂月初基准价",
+      "value": 78500.0,
+      "unit": "元/吨",
+      "status": "actual",
+      "source_url": "https://www.100ppi.com/news/detail-20261208-6601279.html"
+    },
+    {
+      "name": "电池级六氟磷酸锂日涨幅",
+      "value": -0.86,
+      "unit": "百分比",
+      "status": "actual",
+      "source_url": "https://www.100ppi.com/news/detail-20261208-6601279.html"
+    },
+    {
+      "name": "电池级六氟磷酸锂年度最小值",
+      "value": 72250.0,
+      "unit": "元/吨",
+      "status": "reported",
+      "source_url": "https://www.100ppi.com/news/detail-20261208-6601279.html"
+    },
+    {
+      "name": "电池级六氟磷酸锂年度最大值",
+      "value": 119500.0,
+      "unit": "元/吨",
+      "status": "reported",
+      "source_url": "https://www.100ppi.com/news/detail-20261208-6601279.html"
+    },
+    {
+      "name": "电池级六氟磷酸锂年度中位值",
+      "value": 95875.0,
+      "unit": "元/吨",
+      "status": "reported",
+      "source_url": "https://www.100ppi.com/news/detail-20261208-6601279.html"
+    },
+    {
+      "name": "电池级六氟磷酸锂年度平均值",
+      "value": 106445.5,
+      "unit": "元/吨",
+      "status": "reported",
+      "source_url": "https://www.100ppi.com/news/detail-20261208-6601279.html"
+    },
+    {
+      "name": "六氟磷酸锂均差",
+      "value": -4335.41,
+      "unit": "元/吨",
+      "status": "actual",
+      "source_url": "https://www.100ppi.com/news/detail-20261208-6607054.html"
+    },
+    {
+      "name": "六氟磷酸锂10日均线",
+      "value": 74779.17,
+      "unit": "元/吨",
+      "status": "actual",
+      "source_url": "https://www.100ppi.com/news/detail-20261208-6607054.html"
+    },
+    {
+      "name": "六氟磷酸锂20日均线",
+      "value": 79114.58,
+      "unit": "元/吨",
+      "status": "actual",
+      "source_url": "https://www.100ppi.com/news/detail-20261208-6607054.html"
+    },
+    {
+      "name": "CEA收盘价",
+      "value": 91.07,
+      "unit": "元/吨",
+      "status": "actual",
+      "source_url": "https://www.ccn.ac.cn/cets"
+    },
+    {
+      "name": "CEA日涨跌幅",
+      "value": -0.73,
+      "unit": "百分比",
+      "status": "actual",
+      "source_url": "https://www.ccn.ac.cn/cets"
+    },
+    {
+      "name": "CCER成交均价",
+      "value": 90.0,
+      "unit": "元/吨",
+      "status": "actual",
+      "source_url": "https://www.ccn.ac.cn/cets"
+    },
+    {
+      "name": "CCER日成交量",
+      "value": 62792.0,
+      "unit": "吨",
+      "status": "actual",
+      "source_url": "https://www.ccn.ac.cn/cets"
+    },
+    {
+      "name": "全国碳市场当日配额总成交量",
+      "value": 2477582.0,
+      "unit": "吨",
+      "status": "actual",
+      "source_url": "https://www.ccn.ac.cn/cets"
+    },
+    {
+      "name": "全国碳市场大宗协议成交量",
+      "value": 1585509.0,
+      "unit": "吨",
+      "status": "actual",
+      "source_url": "https://www.ccn.ac.cn/cets"
+    },
+    {
+      "name": "全国碳市场大宗协议成交均价",
+      "value": 86.62,
+      "unit": "元/吨",
+      "status": "reported",
+      "source_url": "https://www.ccn.ac.cn/cets"
+    },
+    {
+      "name": "NEM 11月气电量",
+      "value": 446.0,
+      "unit": "吉瓦时",
+      "status": "reported",
+      "source_url": "https://reneweconomy.com.au/gas-generation-hits-new-monthly-low-as-batteries-step-in-to-fill-the-renewable-gaps/"
+    },
+    {
+      "name": "2026年11月负电价小时数",
+      "value": 499.0,
+      "unit": "小时",
+      "status": "reported",
+      "source_url": "https://reneweconomy.com.au/gas-generation-hits-new-monthly-low-as-batteries-step-in-to-fill-the-renewable-gaps/"
+    },
+    {
+      "name": "2025年11月负电价小时数",
+      "value": 1218.0,
+      "unit": "小时",
+      "status": "reported",
+      "source_url": "https://reneweconomy.com.au/gas-generation-hits-new-monthly-low-as-batteries-step-in-to-fill-the-renewable-gaps/"
+    },
+    {
+      "name": "公用事业风光月度发电量",
+      "value": 5.1,
+      "unit": "太瓦时",
+      "status": "reported",
+      "source_url": "https://reneweconomy.com.au/gas-generation-hits-new-monthly-low-as-batteries-step-in-to-fill-the-renewable-gaps/"
+    },
+    {
+      "name": "北领地已承诺能源基础设施投资",
+      "value": 2.5,
+      "unit": "亿澳元",
+      "status": "reported",
+      "source_url": "https://reneweconomy.com.au/nt-to-have-mostly-green-grid-as-new-10-year-plan-finds-solar-and-batteries-half-the-price-of-gas/"
+    },
+    {
+      "name": "北领地2035年光储发电量占比下限",
+      "value": 60.0,
+      "unit": "百分比",
+      "status": "forecast",
+      "source_url": "https://reneweconomy.com.au/nt-to-have-mostly-green-grid-as-new-10-year-plan-finds-solar-and-batteries-half-the-price-of-gas/"
+    },
+    {
+      "name": "Bulabul 1 功率",
+      "value": 300.0,
+      "unit": "兆瓦",
+      "status": "reported",
+      "source_url": "https://reneweconomy.com.au/on-time-and-on-budget-another-big-battery-joins-the-grid-in-nsw-but-wheres-the-wind/"
+    },
+    {
+      "name": "Bulabul 1 容量",
+      "value": 600.0,
+      "unit": "兆瓦时",
+      "status": "reported",
+      "source_url": "https://reneweconomy.com.au/on-time-and-on-budget-another-big-battery-joins-the-grid-in-nsw-but-wheres-the-wind/"
+    },
+    {
+      "name": "Northern battery 功率",
+      "value": 275.0,
+      "unit": "兆瓦",
+      "status": "reported",
+      "source_url": "https://reneweconomy.com.au/on-time-and-on-budget-another-big-battery-joins-the-grid-in-nsw-but-wheres-the-wind/"
+    },
+    {
+      "name": "Northern battery 容量",
+      "value": 1145.0,
+      "unit": "兆瓦时",
+      "status": "reported",
+      "source_url": "https://reneweconomy.com.au/on-time-and-on-budget-another-big-battery-joins-the-grid-in-nsw-but-wheres-the-wind/"
+    }
+  ],
+  "sources": {
+    "policy": [
+      {
+        "title": "2026年11月江苏天然气供需情况通报",
+        "summary": "国家能源局江苏监管办 12 月 8 日 15:52 发布。11 月全省管道天然气供应 23.3 亿方，三大油供应 21.6 亿方、同比降 15.2%。城市燃气 163830 万方、降 0.3%，发电用气 36265 万方、降 51.5%，直供工业 15595 万方、涨 1.3%。1—11 月累计供应 269.8 亿方，三大油 253.2 亿方、降 12.7%。表头单位为万方。",
+        "url": "https://jsb.nea.gov.cn/dtyw/jgdt/202612/t20261208_313885.html",
+        "published": "2026-12-08",
+        "source": "国家能源局江苏监管办公室",
+        "primary": true
+      },
+      {
+        "title": "甘肃能源监管办督促电网企业切实补强供电服务保障突出短板",
+        "summary": "国家能源局甘肃监管办 12 月 8 日 10:06 发布。该办向电网企业印发《监管意见书》，列出非电网直供电小区改造接收、“三供一业”历史遗留、频繁停电与电压越限治理、农村供电质量四项短板，并要求执行“获得电力”与供电质量有关规定。正文用“近日”表述印发时间，未给出具体日期。",
+        "url": "https://gsb.nea.gov.cn/dtyw/jgdt/202612/t20261208_313859.html",
+        "published": "2026-12-08",
+        "source": "国家能源局甘肃监管办公室",
+        "primary": true
+      },
+      {
+        "title": "甘肃能源监管办2026年11月12398热线投诉举报处理情况通报（2026年第11期）",
+        "summary": "国家能源局甘肃监管办 12 月 8 日 10:09 发布。11 月派发甘肃能源企业投诉工单 37 件，集中在电表计量、用电报装与停电抢修，被投诉对象全部为国网甘肃省电力公司。应办结 40 件，及时办结率 100%，申诉 1 件，投诉申诉率 2.50%。接收举报问题线索 1 件，受理 0 件，办结 3 件含往期结转。",
+        "url": "https://gsb.nea.gov.cn/dtyw/jgdt/202612/t20261208_313860.html",
+        "published": "2026-12-08",
+        "source": "国家能源局甘肃监管办公室",
+        "primary": true
+      },
+      {
+        "title": "生态环境部部长黄润秋赴四川省调研生态环境保护工作",
+        "summary": "生态环境部 12 月 8 日发布。调研于 12 月 4 日至 6 日在成都市、德阳市举行，覆盖两家第三方生态环境监测机构与两家大气污染防治企业。座谈听取四川、重庆、贵州关于打击监测机构弄虚作假的工作进展，提出对排污单位实行“一案双罚”“一案双查”。",
+        "url": "https://www.mee.gov.cn/ywdt/hjywnews/202612/t20261208_1189025.shtml",
+        "published": "2026-12-08",
+        "source": "中华人民共和国生态环境部",
+        "primary": true
+      }
+    ],
+    "market": [
+      {
+        "title": "12月8日生意社六氟磷酸锂(电池级)基准价为72250.00元/吨",
+        "summary": "生意社 12 月 8 日 08:30 发布。电池级六氟磷酸锂基准价 72250.00 元/吨，日涨 -0.86%，较月初 78500.00 元/吨降 7.96%。年度区间为 2025-12-08 至 2026-12-08，最小值 72250.00 元，最大值 119500.00 元，中位值 95875 元，平均值 106445.50 元，顶位差 -47250 元，一年位置记为低位。",
+        "url": "https://www.100ppi.com/news/detail-20261208-6601279.html",
+        "published": "2026-12-08",
+        "source": "生意社",
+        "primary": true
+      },
+      {
+        "title": "生意社六氟磷酸锂12月8日均差为-4335.41元/吨 由负向扩大转为缩小",
+        "summary": "生意社 12 月 8 日 18:14 发布。均差 -4335.41 元/吨，口径为 10 日均线 74779.17 元减 20 日均线 79114.58 元。页面称方向由负向扩大转为缩小，读作跌速减缓。该指标为生意社模型值，非成交价。",
+        "url": "https://www.100ppi.com/news/detail-20261208-6607054.html",
+        "published": "2026-12-08",
+        "source": "生意社",
+        "primary": true
+      },
+      {
+        "title": "全国碳市场 2026 年 12 月 8 日 CEA 与 CCER 成交行情",
+        "summary": "碳中和网滚动行情页，页面标示 2026 年 12 月 8 日。CEA 开盘 92.00、最高 92.00、最低 90.00、收盘 91.07 元/吨，跌 0.73%，来源标注上海环境能源交易所。CCER 成交 62792 吨、5651280 元，均价 90.00 元/吨，涨 0.06%，来源标注北京绿色交易所。页面为交易日滚动页，无发布时刻。",
+        "url": "https://www.ccn.ac.cn/cets",
+        "published": "2026-12-08",
+        "source": "全国碳市场综合价格行情",
+        "primary": true
+      },
+      {
+        "title": "Gas generation hits new monthly low as batteries step in to fill the renewable gaps",
+        "summary": "Renew Economy 12 月 8 日发布，引用 Rystad Energy 月度数据。NEM 11 月气电 446 吉瓦时，为 NEM 建成以来同月最低。NEM 与 WEM 负电价小时由 2025 年 11 月 1218 小时降至 499 小时。公用事业风光发电 5.1 太瓦时，同比下降 3%。数据属月度统计初值。",
+        "url": "https://reneweconomy.com.au/gas-generation-hits-new-monthly-low-as-batteries-step-in-to-fill-the-renewable-gaps/",
+        "published": "2026-12-08",
+        "source": "Renew Economy",
+        "primary": true
+      },
+      {
+        "title": "NT to have mostly green grid as new 10-year plan finds solar and batteries half the price of gas",
+        "summary": "Renew Economy 页面日期 12 月 9 日，RSS 时间戳为 12 月 8 日 22:08 UTC，本期按页面日期记。北领地《Securing Territory Power 2026-36》测算十年后光储价格约为燃气发电一半。已承诺 2.5 亿澳元投向热电、大型电池与同步调相机。基准情景下 2035 年光储占年发电量超 60%，含两台燃气机组退役。占比与价格均为规划测算值。",
+        "url": "https://reneweconomy.com.au/nt-to-have-mostly-green-grid-as-new-10-year-plan-finds-solar-and-batteries-half-the-price-of-gas/",
+        "published": "2026-12-09",
+        "source": "Renew Economy",
+        "primary": true
+      }
+    ],
+    "competitors": [
+      {
+        "title": "On time and on budget: Another big battery joins the grid in NSW, but where's the wind?",
+        "summary": "Renew Economy 12 月 8 日报道。Ampyr 的 Bulabul 1（300 兆瓦/600 兆瓦时）完成带电并网，2025 年 8 月开工，该司称进度与预算一致。设备技术来自 Fluence，Wombal Bila Ltd 持股。商业运行目标为 2027 年二季度，扩建目标 400 兆瓦/1000 兆瓦时。",
+        "url": "https://reneweconomy.com.au/on-time-and-on-budget-another-big-battery-joins-the-grid-in-nsw-but-wheres-the-wind/",
+        "published": "2026-12-08",
+        "source": "Renew Economy",
+        "primary": true
+      },
+      {
+        "title": "Tesla's 2026 Holiday Update bundles FSD v15, Grok for older Model 3/Y",
+        "summary": "Electrek 12 月 8 日报道。Tesla 发布 2026 Holiday Update，含 FSD v15 全量推送与老款 Model 3/Y 的 Grok。v15 首波推送始于 11 月 21 日。Tesla 称安全关键场景处理提升 25 倍，未给基线。报道指出 HW3 车辆不在 v15 名单内。",
+        "url": "https://electrek.co/2026/12/08/tesla-2026-holiday-update-fsd-v15-grok-intel/",
+        "published": "2026-12-08",
+        "source": "Electrek",
+        "primary": true
+      }
+    ]
+  },
+  "search_text": "本期主线是气电的时段正在被电池拿走。江苏 11 月发电用气同比下降 51.5%，城市燃气只降 0.3%。澳大利亚 11 月 NEM 气电 446 吉瓦时，为同月最低。负电价小时从 1218 降至 499。风光少发 3%，气电没有承接缺口。电池改变的是时段分配，燃料需求随之同步下移。\n本期 11 条一手来源，10 条发布于 12 月 8 日。江苏 11 月发电用气同比下降 51.5%，城市燃气降 0.3%，累计发电用气降 30.8%。澳大利亚 NEM 11 月气电 446 吉瓦时创同月最低，负电价小时从 1218 降至 499。北领地十年规划测算光储价格约为燃气发电一半。电池级六氟磷酸锂基准价 72250.00 元/吨等于一年最小值，均差缩小 12.50 元。CEA 收盘 91.07 元/吨，CCER 均价 90.00 元/吨，大宗折价 4.45 元。甘肃印发供电服务监管意见书，12398 热线 11 月派发甘肃投诉工单 37 件。\n# Energy Intelligence · 读懂能源变化 — 2026-12-09 能源日报\n\n日期：2026-12-09（周三，Asia/Shanghai）。本期 11 条一手来源，10 条发布于 2026-12-08，1 条发布于 2026-12-09。含政策四条、市场五条、竞对两条。今日为周三，只出日报。\n\n口径边界：\n\n- 国家能源局本部能源要闻页面最新仍为 12 月 4 日，本期政策取区域监管办 12 月 8 日原文。\n- 未检索到国家发展改革委 12 月 8 日至 9 日的能源类新文件，1565 号文只作背景引用。\n- 江苏通报统计期为 11 月，页面发布于 12 月 8 日 15:52。两个日期在本期分别标注。\n- 甘肃两项通报统计期为 11 月，发布时间为 12 月 8 日 10:06 与 10:09。\n- 生态环境部调研举行于 12 月 4 日至 6 日，页面发布于 12 月 8 日，本期不混用两个日期。\n- 碳市场读数来自滚动行情页，页面标示 12 月 8 日交易日，无发布时刻。上海环交所原文未取得。\n- 均差等于 10 日均线减 20 日均线，为生意社模型指标，不是成交价，也不是期货结算价。\n- 12 月 7 日六氟磷酸锂均差出自 12 月 7 日页面，早于收录窗口，本期仅作背景引用。\n- Renew Economy 北领地页面日期为 12 月 9 日，RSS 时间戳为 12 月 8 日 22:08 UTC，本期按页面日期记。\n- 江苏 11 月许可数据与百色整改动态上期已收录，本期不重复列为来源。\n- 未取得可核验的 12 月 8 日上市公司公告原文，本期竞对为海外两条。\n\n## Today's Thesis 今日论点\n\n本期主线是气电的时段正在被电池拿走。江苏 11 月发电用气同比下降 51.5%，城市燃气只降 0.3%。澳大利亚 11 月 NEM 气电 446 吉瓦时，为同月最低。负电价小时从 1218 降至 499。风光少发 3%，气电没有承接缺口。电池改变的是时段分配，燃料需求随之同步下移。\n\n## Executive Summary 今日摘要\n\n江苏给出结构读数。11 月全省管道天然气供应 23.3 亿方，三大油供应 21.6 亿方，同比下降 15.2%。发电用气 36265 万方，同比下降 51.5%。城市燃气 163830 万方，直供工业 15595 万方。1—11 月累计口径下，发电用气同比下降 30.8%。\n\n澳大利亚 11 月给出同一现象的另一侧。NEM 气电 446 吉瓦时，为有记录以来同月最低。NEM 与 WEM 的负电价小时从 1218 降至 499。公用事业风光发电 5.1 太瓦时，同比下降 3%。北领地新十年规划测算，十年后光储组合价格约为燃气发电的一半。\n\n材料价格与碳价同时处于低位。电池级六氟磷酸锂基准价 72250.00 元/吨，等于一年内最小值，较月初下降 7.96%。CEA 收盘 91.07 元/吨，CCER 均价 90.00 元/吨，价差 1.07 元。\n\n监管端两项动作指向供电质量与数据真实性。甘肃向电网企业印发《监管意见书》，要求补强供电服务短板。生态环境部在成都召开座谈，部署整治第三方监测机构造假。\n\n## Policy Daily 政策日报\n\n**江苏发电用气同比下降 51.5%。** [江苏能源监管办](https://jsb.nea.gov.cn/dtyw/jgdt/202612/t20261208_313885.html) 12 月 8 日 15:52 发布《2026 年 11 月江苏天然气供需情况通报》。11 月全省管道天然气供应量 23.3 亿方。中石油、中石化、中海油合计供应 21.6 亿方，同比下降 15.2%。城市燃气 163830 万方，同比下降 0.3%。发电用气 36265 万方，同比下降 51.5%。\n\n累计口径同向。1—11 月全省供应 269.8 亿方，三大油供应 253.2 亿方，同比下降 12.7%。累计发电用气 672431 万方，同比下降 30.8%。累计城市燃气 1712750 万方，同比下降 1.6%。累计直供工业 147304 万方，同比下降 21.8%。单月降幅大于累计降幅，说明减量集中在 11 月出现。\n\n**甘肃就供电服务短板印发监管意见书。** [甘肃能源监管办](https://gsb.nea.gov.cn/dtyw/jgdt/202612/t20261208_313859.html) 12 月 8 日 10:06 发布。该办依据国家法规政策和日常监管发现问题，向电网企业印发《监管意见书》。意见书列出四项短板。前两项为非电网直供电小区改造接收与“三供一业”历史遗留问题。后两项为频繁停电和电压越限治理、农村供电质量提升。\n\n该办要求电网企业执行“获得电力”与供电质量有关规定，并落实国家能源局整改要求。该办将跟踪整改落实情况。\n\n**12398 热线 11 月向甘肃派发投诉工单 37 件。** [甘肃能源监管办](https://gsb.nea.gov.cn/dtyw/jgdt/202612/t20261208_313860.html) 12 月 8 日 10:09 发布 2026 年第 11 期通报。投诉集中在电表计量、用电报装与停电抢修。被投诉对象全部为国网甘肃省电力公司。企业应办结 40 件，全部在 10 个工作日内办结，及时办结率 100%。\n\n该办接收申诉 1 件，投诉申诉率 2.50%。接收举报问题线索 1 件，受理 0 件，办结 3 件含往期结转。\n\n**生态环境部把整治重点指向监测数据造假。** [生态环境部](https://www.mee.gov.cn/ywdt/hjywnews/202612/t20261208_1189025.shtml) 12 月 8 日发布。黄润秋于 12 月 4 日至 6 日在成都市、德阳市调研。调研组查看两家第三方生态环境监测机构的原始记录与台账。该部要求监测数据可追溯、可倒查，并禁止改动设备结构或篡改运行参数。\n\n座谈在成都举行，四川、重庆、贵州三地介绍打击监测机构弄虚作假的工作进展。该部提出对排污单位实行“一案双罚”与“一案双查”，与造假机构同案查处。\n\n## Market Daily 市场日报\n\n**六氟磷酸锂基准价等于一年最小值。** [生意社基准价](https://www.100ppi.com/news/detail-20261208-6601279.html) 12 月 8 日 08:30 发布，电池级六氟磷酸锂基准价 72250.00 元/吨，日涨 -0.86%，较月初 78500.00 元/吨下降 7.96%。统计区间为 2025 年 12 月 8 日至 2026 年 12 月 8 日。最小值 72250.00 元，最大值 119500.00 元，中位值 95875 元，平均值 106445.50 元。底位差 0 元，顶位差 -47250 元，一年位置记为低位。当日读数比年度平均值低 32.1%，该比例由 72250.00 除以 106445.50 得出。\n\n**均差负向缩小 12.50 元。** [生意社均差](https://www.100ppi.com/news/detail-20261208-6607054.html) 12 月 8 日 18:14 发布，均差 -4335.41 元/吨，等于 10 日均线 74779.17 元减 20 日均线 79114.58 元。基准价比 10 日均线低 2529.17 元。该司 12 月 7 日一期页面给出均差 -4347.91 元，见[生意社 12 月 7 日均差](https://www.100ppi.com/news/detail-20261207-6600828.html)，发布时间早于本期收录窗口，仅作背景引用。两个读数相差 12.50 元。\n\n**澳大利亚 11 月气电创同月最低。** [Renew Economy](https://reneweconomy.com.au/gas-generation-hits-new-monthly-low-as-batteries-step-in-to-fill-the-renewable-gaps/) 12 月 8 日报道，数据来自 Rystad Energy。NEM 11 月气电 446 吉瓦时，为 NEM 建成以来同月最低。NEM 与 WEM 负电价小时从 1218 小时降至 499 小时，减少 719 小时，降幅 59.0%。该降幅按两期小时数计算。公用事业风光发电量 5.1 太瓦时，同比下降 3%。\n\n**北领地十年规划给光储更低单价。** [Renew Economy](https://reneweconomy.com.au/nt-to-have-mostly-green-grid-as-new-10-year-plan-finds-solar-and-batteries-half-the-price-of-gas/) 页面日期 12 月 9 日，报道规划《Securing Territory Power 2026-36》。北领地已承诺 2.5 亿澳元投向热电机组、大型电池与同步调相机。规划测算，十年后光伏加储能的价格约为燃气发电的一半。规划预计 2035 年大型光伏、屋顶光伏与储能提供超过 60% 的年发电量。该情景含两台燃气机组退役。\n\n**碳价收盘 91.07 元，大宗折价 4.45 元。** [全国碳市场行情页](https://www.ccn.ac.cn/cets) 标示 12 月 8 日。CEA 开盘 92.00 元/吨，最高 92.00 元，最低 90.00 元，收盘 91.07 元，跌 0.73%。当日配额总成交 2477582 吨、218585827.18 元。大宗协议成交 1585509 吨，均价 86.62 元/吨，该均价由大宗成交额除以大宗成交量得出。\n\nCCER 成交 62792 吨、5651280 元，均价 90.00 元/吨，涨 0.06%。CEA 与 CCER 价差 1.07 元。\n\n## Competitor Watch 竞对观察\n\n**Ampyr 首座大型电池完成带电。** [Renew Economy](https://reneweconomy.com.au/on-time-and-on-budget-another-big-battery-joins-the-grid-in-nsw-but-wheres-the-wind/) 12 月 8 日报道。Bulabul 1 位于新南威尔士州 Wellington 附近，规模 300 兆瓦、600 兆瓦时。项目 2025 年 8 月开工，Ampyr 称进度与预算一致。设备技术来自 Fluence。\n\n原住民团体 Wombal Bila Ltd 持有项目股权。商业运行目标为 2027 年二季度。\n\n该司计划把 Bulabul 扩至 400 兆瓦、1000 兆瓦时。另一项目 Northern battery 位于南澳 Port Augusta，规模 275 兆瓦、1145 兆瓦时。州政府合同锁定最多 8 小时调节时长。标称时长 4.16 小时，该值由 1145 除以 275 得出。新南威尔士州目前仅一座风电场在建，Eraring 电厂关闭时间仍为 2029 年 4 月。\n\n**Tesla 假日更新把 FSD v15 推向全量。** [Electrek](https://electrek.co/2026/12/08/tesla-2026-holiday-update-fsd-v15-grok-intel/) 12 月 8 日报道。Tesla 发布 2026 Holiday Update，FSD v15 列入其中。v15 首波推送始于 11 月 21 日。Tesla 称安全关键场景处理提升 25 倍，未给基线。搭载英特尔芯片的老款 Model 3 与 Model Y 获得 Grok。\n\n更新含 XL 字号、触屏调节座椅与后视镜、后排屏可完全关闭。\n\nElectrek 指出 HW3 车辆不在 v15 名单内。部分 HW3 车主的 FSD 选装支出最高 1.5 万美元。该判断出自报道本身，属媒体评价而非公司披露。补偿条款、时间与金额均未公布。\n\n## Signal Dashboard 信号看板\n\n| 指标 | 读数 | 口径 | 信号 |\n|---|---|---|---|\n| 江苏 11 月发电用气 | 36265 万方 | 12 月 8 日通报 | 同比降 51.5% |\n| 江苏 11 月城市燃气 | 163830 万方 | 12 月 8 日通报 | 同比降 0.3% |\n| 六氟磷酸锂基准价 | 72250.00 元/吨 | 12 月 8 日 | 等于年度最小值 |\n| 六氟磷酸锂均差 | -4335.41 元/吨 | 12 月 8 日 | 负向缩小 12.50 元 |\n| CEA 收盘 | 91.07 元/吨 | 12 月 8 日 | 跌 0.73% |\n| NEM 11 月气电 | 446 吉瓦时 | 12 月 8 日报道 | 同月最低 |\n| 负电价小时 | 499 小时 | 11 月 | 同比减 719 小时 |\n| Bulabul 1 | 300 兆瓦 | 12 月 8 日 | 已带电并网 |\n\n## Deep Insight 深度洞察\n\n发电用气的下降与气电出力的下降来自同一处机制。江苏 11 月发电用气同比降 51.5%，城市燃气只降 0.3%。两个降幅相差 51.2 个百分点。全省管道天然气总量降 15.2%，说明减量集中在发电部门而非全部用户。气电的燃料需求由峰谷时段决定，不由总用电量决定。电池与需求响应改变时段分配，燃料端的反应因此快于其他部门。\n\n澳大利亚的月度数据给出同方向的证据。11 月公用事业风光发电同比降 3%，气电没有承接这部分缺口。NEM 气电降至 446 吉瓦时，为同月最低。同期负电价小时从 1218 降至 499，减少 719 小时。\n\n电池把午间过剩电量搬到晚峰，过剩时段因此减少。当价格不再被压到负值，气电的调用窗口同步收缩。风光少发与气电少发同时出现，指向同一套时段结构在变化。\n\n成本比较因此换了基准。北领地规划不再用可再生能源占比设定目标，而用十年后的度电成本排序技术路线。规划测算光储组合价格约为燃气发电的一半。发布该规划的政府此前取消了既定的可再生能源占比目标。结论仍指向光储，说明驱动因素是价格而非承诺。招标与规划把评价口径从装机容量移到可用时段，与甘肃的供电质量监管属于同一类变化。\n\n材料端配合这条链条。六氟磷酸锂基准价 72250.00 元/吨等于一年最小值，底位差 0 元。均差 -4335.41 元仍为负，本期较 12 月 7 日缩小 12.50 元。价格创新低与跌速放缓同时出现，指向库存出清接近完成，该判断属推断。电解液成本下行压低储能系统报价，电池替换气电调用窗口的门槛随之下降。\n\n碳市场端给出另一处口径差异。CEA 收盘 91.07 元/吨，大宗协议均价 86.62 元/吨，两者差 4.45 元。当日成交量中大宗占 64.0%，该比例由大宗成交量除以总成交量得出。履约需求主要通过场外大宗以更低价格满足，挂牌价承担的价格发现功能有限。CCER 均价 90.00 元/吨，与 CEA 价差 1.07 元。两项权益的价格已接近到可以互为替代。\n\n监管动作与上述价格同时收紧。甘肃要求电网企业补强非直供小区接收与频繁停电治理。12398 热线 11 月向甘肃派发投诉工单 37 件，电表计量、用电报装与停电抢修占多数。投诉对象全部为国网甘肃省电力公司。供电质量由此成为可计量、可申诉的考核对象。\n\n生态环境部同期部署整治第三方监测数据造假，并对排污单位实行一案双罚。排放数据的可核验性决定碳配额结算的基础，这一步与碳价差 1.07 元处在同一条链上。\n\n## Tomorrow Watch 明日观察\n\n1. **江苏 12 月用气** 核对发电用气降幅是否收窄，并观察供暖季城市燃气的回升幅度。\n2. **碳市场连续价** 取 12 月 9 日 CEA 与 CCER 收盘，确认大宗折价 4.45 元是否延续。\n3. **六氟磷酸锂** 跟踪 12 月 9 日基准价是否脱离一年低位，核对 10 日均线走向。\n4. **甘肃意见落实** 关注电网企业是否公布非直供小区接收与停电治理的时间表。\n5. **NTESMO 组建** 核对北领地系统运行机构与评审委员会的成立时间与人员构成。\n6. **Bulabul 调试** 跟踪项目进入商业运行的时点与容量扩充的最终决定。\n\n## One Chart 一图\n\n![江苏 2026 年 11 月管道天然气分用户供应量](assets/chart.svg)\n\n图中四条读数取自江苏能源监管办 12 月 8 日通报表一，单位为万方。城市燃气 163830 万方，发电 36265 万方，直供工业 15595 万方，三类合计 215690 万方。合计由本期加总三类得出，页面口径记为 21.6 亿方。发电类占三大油供应量的 16.8%，该比例由发电万方数除以合计万方数得出。口径为中石油、中石化、中海油三类供应，不含其他经营主体。\n\n## Quote of the Day 今日引述\n\n> \"Hours of negative prices are continuing to plummet as utility battery capacity continues to increase.\"\n> — David Dixon，Rystad Energy 高级分析师。本句出自该分析师对澳大利亚 2026 年 11 月电力月度数据的评论，见 Renew Economy 12 月 8 日报道。\n\n中文译文：负电价小时数正在继续减少，因为公用事业电池容量在继续增加。译文按原文语序拆分，plummet 处理为减少。\n\n## Action Items 行动清单\n\n1. **气量合同复核** 按发电用气同比降 51.5% 重估照付不议条款与两票结算假设。\n2. **时段价值测算** 用负电价减少 719 小时校准储能套利模型的价差假设。\n3. **电解液采购** 以六氟磷酸锂一年低位重排采购批量与长协占比。\n4. **供电质量台账** 对照甘肃《监管意见书》四项短板建立整改清单与完成时限。\n5. **投诉数据接入** 把 12398 三类高频问题纳入内部服务考核与月度复盘。\n6. **监测数据留痕** 自查在线监测设备的参数变更日志与原始记录保存周期。\n7. **海外比价更新** 用北领地十年测算的度电比价刷新光储与燃气的选型阈值。\n\n天然气发电 发电用气 城市燃气 江苏 气电出力 负电价 电池储能 同步调相机 北领地 度电成本 六氟磷酸锂 基准价 均差 全国碳市场 CEA CCER 大宗协议 监管意见书 12398热线 供电质量 监测数据造假 Fluence Ampyr Tesla FSD"
+}

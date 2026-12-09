@@ -1,6 +1,600 @@
 [
   {
     "schema_version": 1,
+    "date": "2026-12-10",
+    "generated_at": "2026-12-10T07:31:54+08:00",
+    "model": "Qoder",
+    "mode": "model",
+    "thesis": "本期主线是储能开始按时长计价。新南威尔士州长时储能招标授标 1,288 兆瓦、12,302 兆瓦时，平均时长 9.55 小时。六个中标项目里五个是锂电池，唯一抽水蓄能项目时长 8.5 小时。六氟磷酸锂基准价 71250 元/吨落在一年最低。招标把容量与时长分开标价，电池在长时段排到抽水蓄能之前。",
+    "summary": "本期 12 条一手来源，发布于 12 月 9 日。新南威尔士州长时储能授标 1,288 兆瓦、12,302 兆瓦时，平均 9.55 小时，五个电池项目时长全部超过唯一抽水蓄能。发电侧授标 7.1 吉瓦，风电名义均价 175 澳元。六氟磷酸锂基准价 71250 元/吨等于一年最小值，均差重新扩大 106.25 元。海上风电累计 51.27 吉瓦。国家能源局修订许可证注销办法，公告期 30 日。",
+    "relative_html": "2026/12/2026-12-10/Daily%20Intelligence.html",
+    "topics": [
+      "长时储能",
+      "抽水蓄能",
+      "锂电池",
+      "调节时长",
+      "长期能源服务协议",
+      "新南威尔士州",
+      "风电招标",
+      "光伏中标",
+      "名义均价",
+      "海上风电",
+      "累计装机",
+      "十五五规划",
+      "六氟磷酸锂",
+      "基准价",
+      "均差",
+      "液化天然气",
+      "许可证注销",
+      "公告期",
+      "电子证照",
+      "承装（修、试）",
+      "钢结构隐患",
+      "挂牌督办",
+      "环评公示",
+      "调整井",
+      "渤海油田",
+      "阿特斯",
+      "储能系统出货",
+      "Frontier Energy",
+      "Waroona",
+      "财务闭环",
+      "澳交所公告",
+      "国家能源局",
+      "生态环境部",
+      "生意社",
+      "Renew Economy"
+    ],
+    "quote": {
+      "english": "This is the largest generation tender outcome to date, but the scale is only part of the story.",
+      "speaker": "Nevenka Codevelle，ASL 首席执行官",
+      "chinese": "这是迄今最大的发电侧招标结果，但规模只是故事的一部分。报道未给出 ASL 的机构全称，story 处理为其中一部分。",
+      "source_url": "https://reneweconomy.com.au/nsw-secures-record-5-8-gw-of-new-wind-capacity-in-race-to-replace-coal-but-pays-a-higher-price/"
+    },
+    "markets": [
+      {
+        "name": "新州长时储能授标总功率",
+        "value": 1288,
+        "unit": "兆瓦",
+        "status": "reported",
+        "source_url": "https://reneweconomy.com.au/five-big-batteries-win-long-duration-storage-tender-all-have-longer-storage-than-sole-pumped-hydro-winner/"
+      },
+      {
+        "name": "新州长时储能授标总电量",
+        "value": 12302,
+        "unit": "兆瓦时",
+        "status": "reported",
+        "source_url": "https://reneweconomy.com.au/five-big-batteries-win-long-duration-storage-tender-all-have-longer-storage-than-sole-pumped-hydro-winner/"
+      },
+      {
+        "name": "新州长时储能平均调节时长",
+        "value": 9.55,
+        "unit": "小时",
+        "status": "estimate",
+        "source_url": "https://reneweconomy.com.au/five-big-batteries-win-long-duration-storage-tender-all-have-longer-storage-than-sole-pumped-hydro-winner/"
+      },
+      {
+        "name": "新州长时储能中标项目数",
+        "value": 6,
+        "unit": "个",
+        "status": "reported",
+        "source_url": "https://reneweconomy.com.au/five-big-batteries-win-long-duration-storage-tender-all-have-longer-storage-than-sole-pumped-hydro-winner/"
+      },
+      {
+        "name": "新州电池中标项目数",
+        "value": 5,
+        "unit": "个",
+        "status": "reported",
+        "source_url": "https://reneweconomy.com.au/five-big-batteries-win-long-duration-storage-tender-all-have-longer-storage-than-sole-pumped-hydro-winner/"
+      },
+      {
+        "name": "新州抽水蓄能中标功率",
+        "value": 385,
+        "unit": "兆瓦",
+        "status": "reported",
+        "source_url": "https://reneweconomy.com.au/five-big-batteries-win-long-duration-storage-tender-all-have-longer-storage-than-sole-pumped-hydro-winner/"
+      },
+      {
+        "name": "新州抽水蓄能中标电量",
+        "value": 3254,
+        "unit": "兆瓦时",
+        "status": "reported",
+        "source_url": "https://reneweconomy.com.au/five-big-batteries-win-long-duration-storage-tender-all-have-longer-storage-than-sole-pumped-hydro-winner/"
+      },
+      {
+        "name": "新州抽水蓄能调节时长",
+        "value": 8.5,
+        "unit": "小时",
+        "status": "reported",
+        "source_url": "https://reneweconomy.com.au/five-big-batteries-win-long-duration-storage-tender-all-have-longer-storage-than-sole-pumped-hydro-winner/"
+      },
+      {
+        "name": "新州长时储能定义下限",
+        "value": 8,
+        "unit": "小时",
+        "status": "reported",
+        "source_url": "https://reneweconomy.com.au/five-big-batteries-win-long-duration-storage-tender-all-have-longer-storage-than-sole-pumped-hydro-winner/"
+      },
+      {
+        "name": "新州电池中标功率合计",
+        "value": 903,
+        "unit": "兆瓦",
+        "status": "estimate",
+        "source_url": "https://reneweconomy.com.au/five-big-batteries-win-long-duration-storage-tender-all-have-longer-storage-than-sole-pumped-hydro-winner/"
+      },
+      {
+        "name": "新州电池中标电量合计",
+        "value": 9048,
+        "unit": "兆瓦时",
+        "status": "estimate",
+        "source_url": "https://reneweconomy.com.au/five-big-batteries-win-long-duration-storage-tender-all-have-longer-storage-than-sole-pumped-hydro-winner/"
+      },
+      {
+        "name": "新州电池电量占比",
+        "value": 73.5,
+        "unit": "%",
+        "status": "estimate",
+        "source_url": "https://reneweconomy.com.au/five-big-batteries-win-long-duration-storage-tender-all-have-longer-storage-than-sole-pumped-hydro-winner/"
+      },
+      {
+        "name": "新州电池功率占比",
+        "value": 70.1,
+        "unit": "%",
+        "status": "estimate",
+        "source_url": "https://reneweconomy.com.au/five-big-batteries-win-long-duration-storage-tender-all-have-longer-storage-than-sole-pumped-hydro-winner/"
+      },
+      {
+        "name": "新州发电侧授标总量",
+        "value": 7.1,
+        "unit": "吉瓦",
+        "status": "reported",
+        "source_url": "https://reneweconomy.com.au/nsw-secures-record-5-8-gw-of-new-wind-capacity-in-race-to-replace-coal-but-pays-a-higher-price/"
+      },
+      {
+        "name": "新州风电授标容量",
+        "value": 5.8,
+        "unit": "吉瓦",
+        "status": "reported",
+        "source_url": "https://reneweconomy.com.au/nsw-secures-record-5-8-gw-of-new-wind-capacity-in-race-to-replace-coal-but-pays-a-higher-price/"
+      },
+      {
+        "name": "新州光伏授标容量",
+        "value": 1.3,
+        "unit": "吉瓦",
+        "status": "reported",
+        "source_url": "https://reneweconomy.com.au/nsw-secures-record-5-8-gw-of-new-wind-capacity-in-race-to-replace-coal-but-pays-a-higher-price/"
+      },
+      {
+        "name": "新州发电侧招标目标",
+        "value": 2.5,
+        "unit": "吉瓦",
+        "status": "reported",
+        "source_url": "https://reneweconomy.com.au/nsw-secures-record-5-8-gw-of-new-wind-capacity-in-race-to-replace-coal-but-pays-a-higher-price/"
+      },
+      {
+        "name": "新州授标对目标倍数",
+        "value": 2.84,
+        "unit": "倍",
+        "status": "estimate",
+        "source_url": "https://reneweconomy.com.au/nsw-secures-record-5-8-gw-of-new-wind-capacity-in-race-to-replace-coal-but-pays-a-higher-price/"
+      },
+      {
+        "name": "新州风电名义均价",
+        "value": 175,
+        "unit": "澳元/兆瓦时",
+        "status": "reported",
+        "source_url": "https://reneweconomy.com.au/nsw-secures-record-5-8-gw-of-new-wind-capacity-in-race-to-replace-coal-but-pays-a-higher-price/"
+      },
+      {
+        "name": "新州风电实际均价",
+        "value": 125,
+        "unit": "澳元/兆瓦时",
+        "status": "reported",
+        "source_url": "https://reneweconomy.com.au/nsw-secures-record-5-8-gw-of-new-wind-capacity-in-race-to-replace-coal-but-pays-a-higher-price/"
+      },
+      {
+        "name": "新州混合合同储能电量",
+        "value": 3,
+        "unit": "吉瓦时",
+        "status": "reported",
+        "source_url": "https://reneweconomy.com.au/nsw-secures-record-5-8-gw-of-new-wind-capacity-in-race-to-replace-coal-but-pays-a-higher-price/"
+      },
+      {
+        "name": "新州风电中标项目数",
+        "value": 10,
+        "unit": "个",
+        "status": "reported",
+        "source_url": "https://reneweconomy.com.au/nsw-secures-record-5-8-gw-of-new-wind-capacity-in-race-to-replace-coal-but-pays-a-higher-price/"
+      },
+      {
+        "name": "新州光伏中标项目数",
+        "value": 6,
+        "unit": "个",
+        "status": "reported",
+        "source_url": "https://reneweconomy.com.au/nsw-secures-record-5-8-gw-of-new-wind-capacity-in-race-to-replace-coal-but-pays-a-higher-price/"
+      },
+      {
+        "name": "中国海上风电累计装机（10 月末）",
+        "value": 51.27,
+        "unit": "吉瓦",
+        "status": "reported",
+        "source_url": "https://reneweconomy.com.au/china-passes-stunning-offshore-wind-milestone-enough-turbines-in-the-sea-to-power-30-million-homes/"
+      },
+      {
+        "name": "中国海上风电累计装机（9 月末）",
+        "value": 49.84,
+        "unit": "吉瓦",
+        "status": "reported",
+        "source_url": "https://reneweconomy.com.au/china-passes-stunning-offshore-wind-milestone-enough-turbines-in-the-sea-to-power-30-million-homes/"
+      },
+      {
+        "name": "中国海上风电单月新增",
+        "value": 1.43,
+        "unit": "吉瓦",
+        "status": "reported",
+        "source_url": "https://reneweconomy.com.au/china-passes-stunning-offshore-wind-milestone-enough-turbines-in-the-sea-to-power-30-million-homes/"
+      },
+      {
+        "name": "中国海上风电年发电量",
+        "value": 1000,
+        "unit": "亿千瓦时",
+        "status": "reported",
+        "source_url": "https://reneweconomy.com.au/china-passes-stunning-offshore-wind-milestone-enough-turbines-in-the-sea-to-power-30-million-homes/"
+      },
+      {
+        "name": "海上风电对应家庭用电户数",
+        "value": 3000,
+        "unit": "万户",
+        "status": "estimate",
+        "source_url": "https://reneweconomy.com.au/china-passes-stunning-offshore-wind-milestone-enough-turbines-in-the-sea-to-power-30-million-homes/"
+      },
+      {
+        "name": "英国海上风电累计装机",
+        "value": 17,
+        "unit": "吉瓦",
+        "status": "reported",
+        "source_url": "https://reneweconomy.com.au/china-passes-stunning-offshore-wind-milestone-enough-turbines-in-the-sea-to-power-30-million-homes/"
+      },
+      {
+        "name": "欧洲海上风电累计装机",
+        "value": 40,
+        "unit": "吉瓦",
+        "status": "reported",
+        "source_url": "https://reneweconomy.com.au/china-passes-stunning-offshore-wind-milestone-enough-turbines-in-the-sea-to-power-30-million-homes/"
+      },
+      {
+        "name": "十五五海上风电装机目标",
+        "value": 100,
+        "unit": "吉瓦",
+        "status": "forecast",
+        "source_url": "https://reneweconomy.com.au/china-passes-stunning-offshore-wind-milestone-enough-turbines-in-the-sea-to-power-30-million-homes/"
+      },
+      {
+        "name": "六氟磷酸锂基准价（12 月 9 日）",
+        "value": 71250.0,
+        "unit": "元/吨",
+        "status": "reported",
+        "source_url": "https://www.100ppi.com/news/detail-20261209-6607519.html"
+      },
+      {
+        "name": "六氟磷酸锂基准价月初值",
+        "value": 78500.0,
+        "unit": "元/吨",
+        "status": "reported",
+        "source_url": "https://www.100ppi.com/news/detail-20261209-6607519.html"
+      },
+      {
+        "name": "六氟磷酸锂一年最小值",
+        "value": 71250.0,
+        "unit": "元/吨",
+        "status": "reported",
+        "source_url": "https://www.100ppi.com/news/detail-20261209-6607519.html"
+      },
+      {
+        "name": "六氟磷酸锂一年最大值",
+        "value": 119500.0,
+        "unit": "元/吨",
+        "status": "reported",
+        "source_url": "https://www.100ppi.com/news/detail-20261209-6607519.html"
+      },
+      {
+        "name": "六氟磷酸锂一年中位值",
+        "value": 95375,
+        "unit": "元/吨",
+        "status": "reported",
+        "source_url": "https://www.100ppi.com/news/detail-20261209-6607519.html"
+      },
+      {
+        "name": "六氟磷酸锂一年平均值",
+        "value": 106256.27,
+        "unit": "元/吨",
+        "status": "reported",
+        "source_url": "https://www.100ppi.com/news/detail-20261209-6607519.html"
+      },
+      {
+        "name": "六氟磷酸锂顶位差",
+        "value": -48250,
+        "unit": "元/吨",
+        "status": "reported",
+        "source_url": "https://www.100ppi.com/news/detail-20261209-6607519.html"
+      },
+      {
+        "name": "六氟磷酸锂日涨幅",
+        "value": -1.38,
+        "unit": "%",
+        "status": "reported",
+        "source_url": "https://www.100ppi.com/news/detail-20261209-6607519.html"
+      },
+      {
+        "name": "六氟磷酸锂较月初跌幅",
+        "value": -9.24,
+        "unit": "%",
+        "status": "reported",
+        "source_url": "https://www.100ppi.com/news/detail-20261209-6607519.html"
+      },
+      {
+        "name": "六氟磷酸锂相对年均值偏离",
+        "value": -32.9,
+        "unit": "%",
+        "status": "estimate",
+        "source_url": "https://www.100ppi.com/news/detail-20261209-6607519.html"
+      },
+      {
+        "name": "六氟磷酸锂均差（12 月 9 日）",
+        "value": -4441.66,
+        "unit": "元/吨",
+        "status": "reported",
+        "source_url": "https://www.100ppi.com/news/detail-20261209-6613240.html"
+      },
+      {
+        "name": "六氟磷酸锂 10 日均线",
+        "value": 73916.67,
+        "unit": "元/吨",
+        "status": "reported",
+        "source_url": "https://www.100ppi.com/news/detail-20261209-6613240.html"
+      },
+      {
+        "name": "六氟磷酸锂 20 日均线",
+        "value": 78358.33,
+        "unit": "元/吨",
+        "status": "reported",
+        "source_url": "https://www.100ppi.com/news/detail-20261209-6613240.html"
+      },
+      {
+        "name": "六氟磷酸锂均差环比变化",
+        "value": 106.25,
+        "unit": "元/吨",
+        "status": "estimate",
+        "source_url": "https://www.100ppi.com/news/detail-20261209-6613240.html"
+      },
+      {
+        "name": "液化天然气均差（12 月 9 日）",
+        "value": -160.0,
+        "unit": "元/吨",
+        "status": "reported",
+        "source_url": "https://www.100ppi.com/news/detail-20261209-6613232.html"
+      },
+      {
+        "name": "液化天然气 10 日均线",
+        "value": 6144.0,
+        "unit": "元/吨",
+        "status": "reported",
+        "source_url": "https://www.100ppi.com/news/detail-20261209-6613232.html"
+      },
+      {
+        "name": "液化天然气 20 日均线",
+        "value": 6304.0,
+        "unit": "元/吨",
+        "status": "reported",
+        "source_url": "https://www.100ppi.com/news/detail-20261209-6613232.html"
+      },
+      {
+        "name": "液化天然气基准价（12 月 9 日）",
+        "value": 6036.0,
+        "unit": "元/吨",
+        "status": "reported",
+        "source_url": "https://www.100ppi.com/news/detail-20261209-6613232.html"
+      },
+      {
+        "name": "许可证注销公告期",
+        "value": 30,
+        "unit": "日",
+        "status": "reported",
+        "source_url": "https://www.nea.gov.cn/20261209/e2df5b1643d64412b0016b36789c52ef/c.html"
+      },
+      {
+        "name": "承装（修、试）持证企业数",
+        "value": 5,
+        "unit": "万家",
+        "status": "reported",
+        "source_url": "https://www.nea.gov.cn/20261209/e2df5b1643d64412b0016b36789c52ef/c.html"
+      },
+      {
+        "name": "注销办法章条数",
+        "value": 18,
+        "unit": "条",
+        "status": "reported",
+        "source_url": "https://www.nea.gov.cn/20261209/e2df5b1643d64412b0016b36789c52ef/c.html"
+      },
+      {
+        "name": "环评公示工作日",
+        "value": 5,
+        "unit": "个工作日",
+        "status": "reported",
+        "source_url": "https://www.mee.gov.cn/ywdt/gsgg/gongshi/gsq/202612/t20261209_1189057.shtml"
+      },
+      {
+        "name": "阿特斯三季度营收",
+        "value": 14,
+        "unit": "亿美元",
+        "status": "reported",
+        "source_url": "https://www.100ppi.com/news/detail-20261209-6612978.html"
+      },
+      {
+        "name": "阿特斯三季度毛利率",
+        "value": 13.5,
+        "unit": "%",
+        "status": "reported",
+        "source_url": "https://www.100ppi.com/news/detail-20261209-6612978.html"
+      },
+      {
+        "name": "阿特斯三季度组件出货",
+        "value": 3.5,
+        "unit": "吉瓦",
+        "status": "reported",
+        "source_url": "https://www.100ppi.com/news/detail-20261209-6612978.html"
+      },
+      {
+        "name": "阿特斯三季度储能出货",
+        "value": 3.6,
+        "unit": "吉瓦时",
+        "status": "reported",
+        "source_url": "https://www.100ppi.com/news/detail-20261209-6612978.html"
+      },
+      {
+        "name": "Waroona 光伏装机",
+        "value": 132,
+        "unit": "兆瓦",
+        "status": "reported",
+        "source_url": "https://reneweconomy.com.au/construction-ramps-up-as-states-biggest-solar-battery-hybrid-reaches-financial-close/"
+      },
+      {
+        "name": "Waroona 储能功率",
+        "value": 81.5,
+        "unit": "兆瓦",
+        "status": "reported",
+        "source_url": "https://reneweconomy.com.au/construction-ramps-up-as-states-biggest-solar-battery-hybrid-reaches-financial-close/"
+      },
+      {
+        "name": "Waroona 储能最长时长",
+        "value": 7,
+        "unit": "小时",
+        "status": "reported",
+        "source_url": "https://reneweconomy.com.au/construction-ramps-up-as-states-biggest-solar-battery-hybrid-reaches-financial-close/"
+      },
+      {
+        "name": "Waroona 债务融资上限",
+        "value": 2.8,
+        "unit": "亿澳元",
+        "status": "reported",
+        "source_url": "https://reneweconomy.com.au/construction-ramps-up-as-states-biggest-solar-battery-hybrid-reaches-financial-close/"
+      },
+      {
+        "name": "Waroona 股权募集额",
+        "value": 1.1,
+        "unit": "亿澳元",
+        "status": "reported",
+        "source_url": "https://reneweconomy.com.au/construction-ramps-up-as-states-biggest-solar-battery-hybrid-reaches-financial-close/"
+      }
+    ],
+    "sources": {
+      "policy": [
+        {
+          "title": "国家能源局关于修订印发《承装（修、试）电力设施许可证注销管理办法》的通知",
+          "summary": "国能发资质规〔2026〕102 号，12 月 9 日挂网，正文标注制发日期为 11 月 24 日。办法废止 2021 年版 48 号文，规定许可证注销的法定情形、实施主体与办理程序。",
+          "url": "https://www.nea.gov.cn/20261209/d059a729d22d44f9abcdfa98100fdd0b/c.html",
+          "published": "2026-12-09",
+          "source": "国家能源局",
+          "primary": true
+        },
+        {
+          "title": "《承装（修、试）电力设施许可证注销管理办法》政策解读",
+          "summary": "国家能源局 12 月 9 日发布。办法共 4 章 18 条。被许可人未申请注销时，派出机构核实后发布注销公告，公告期 30 日。新增以欺骗手段取证承揽工程的吊销情形，注销后电子证照同步作废。全国持证企业超 5 万家，民营企业占比超八成。",
+          "url": "https://www.nea.gov.cn/20261209/e2df5b1643d64412b0016b36789c52ef/c.html",
+          "published": "2026-12-09",
+          "source": "国家能源局",
+          "primary": true
+        },
+        {
+          "title": "福建能源监管办积极推进全省电厂钢结构隐患专项排查整治工作取得实效",
+          "summary": "国家能源局福建监管办 12 月 9 日发布。排查覆盖全省主力发电企业钢桁架与支吊架结构，三、四级输煤栈桥按重大隐患上报并挂牌督办，二级结构建台账加密巡检。通报无量化读数。",
+          "url": "https://www.nea.gov.cn/20261209/55691127f4be4ce590d2d885adf97bf4/c.html",
+          "published": "2026-12-09",
+          "source": "国家能源局福建能源监管办公室",
+          "primary": true
+        },
+        {
+          "title": "生态环境部关于渤中34—9／垦利3—2／垦利10—1／垦利10—2油田调整井项目生态环境影响评价文件拟进行审查公示",
+          "summary": "生态环境部 12 月 9 日发布，公示期为 12 月 9 日至 12 月 15 日共 5 个工作日。属海洋工程环评审查公示，公示起五日内可申请听证。",
+          "url": "https://www.mee.gov.cn/ywdt/gsgg/gongshi/gsq/202612/t20261209_1189057.shtml",
+          "published": "2026-12-09",
+          "source": "生态环境部",
+          "primary": true
+        }
+      ],
+      "market": [
+        {
+          "title": "12月9日生意社六氟磷酸锂(电池级)基准价为71250.00元/吨",
+          "summary": "生意社 12 月 9 日 08:30 发布。基准价 71250.00 元/吨，日涨 -1.38%，较月初 78500.00 元下降 9.24%。年度区间最小值 71250.00 元、最大值 119500.00 元、中位值 95375 元、平均值 106256.27 元，底位差 0 元，一年位置为低位。",
+          "url": "https://www.100ppi.com/news/detail-20261209-6607519.html",
+          "published": "2026-12-09",
+          "source": "生意社",
+          "primary": true
+        },
+        {
+          "title": "生意社六氟磷酸锂12月9日均差为-4441.66元/吨 由负向缩小重新扩大",
+          "summary": "生意社 12 月 9 日 18:14 发布。均差 -4441.66 元/吨，等于 10 日均线 73916.67 元减 20 日均线 78358.33 元。均差由负向缩小转为重新扩大。指标为模型读数，非成交价。",
+          "url": "https://www.100ppi.com/news/detail-20261209-6613240.html",
+          "published": "2026-12-09",
+          "source": "生意社",
+          "primary": true
+        },
+        {
+          "title": "生意社液化天然气12月9日均差为-160.00元/吨 由负向缩小重新扩大",
+          "summary": "生意社 12 月 9 日 18:14 发布。均差 -160.00 元/吨，等于 10 日均线 6144.00 元减 20 日均线 6304.00 元。同日基准价 6036.00 元/吨。指标为模型读数，非成交价。",
+          "url": "https://www.100ppi.com/news/detail-20261209-6613232.html",
+          "published": "2026-12-09",
+          "source": "生意社",
+          "primary": true
+        },
+        {
+          "title": "China passes stunning offshore wind milestone – enough turbines in the sea to power 30 million homes",
+          "summary": "Renew Economy 12 月 9 日报道国家能源局数据。10 月末中国海上风电累计 51.27 吉瓦，9 月末 49.84 吉瓦，年发电量超 1,000 亿千瓦时。英国不足 17 吉瓦，欧洲不足 40 吉瓦，十五五目标超 100 吉瓦。",
+          "url": "https://reneweconomy.com.au/china-passes-stunning-offshore-wind-milestone-enough-turbines-in-the-sea-to-power-30-million-homes/",
+          "published": "2026-12-09",
+          "source": "Renew Economy",
+          "primary": true
+        },
+        {
+          "title": "Watershed moment: NSW secures record 5.8 GW of new wind capacity, but has to pay a higher price",
+          "summary": "Renew Economy 12 月 9 日报道（页面日期 12 月 10 日）。新州授标 10 个风电项目近 5.8 吉瓦、6 个光伏项目 1.3 吉瓦，招标目标 2.5 吉瓦。风电名义均价 175 澳元/兆瓦时，实际 125 澳元，项目须在 2032 年前建成。",
+          "url": "https://reneweconomy.com.au/nsw-secures-record-5-8-gw-of-new-wind-capacity-in-race-to-replace-coal-but-pays-a-higher-price/",
+          "published": "2026-12-09",
+          "source": "Renew Economy",
+          "primary": true
+        },
+        {
+          "title": "Five big batteries win long duration storage tender, all have longer storage than sole pumped hydro winner",
+          "summary": "Renew Economy 12 月 9 日报道（页面日期 12 月 10 日）。新州长时储能授标 6 个项目、1,288 兆瓦、12,302 兆瓦时，定义为 8 小时以上。五个电池项目时长超过唯一抽水蓄能 Lake Lyell 的 8.5 小时。",
+          "url": "https://reneweconomy.com.au/five-big-batteries-win-long-duration-storage-tender-all-have-longer-storage-than-sole-pumped-hydro-winner/",
+          "published": "2026-12-09",
+          "source": "Renew Economy",
+          "primary": true
+        }
+      ],
+      "competitors": [
+        {
+          "title": "PriceSeek提醒：阿特斯2026年Q3组件储能出货数据公布",
+          "summary": "生意社 12 月 9 日 15:31 转述公司三季度数据。营收 14 亿美元约合人民币 94.92 亿元，毛利率 13.5%，组件出货 3.5 吉瓦，储能系统出货 3.6 吉瓦时。未取得公告原文。",
+          "url": "https://www.100ppi.com/news/detail-20261209-6612978.html",
+          "published": "2026-12-09",
+          "source": "生意社",
+          "primary": true
+        },
+        {
+          "title": "Construction ramps up as state's biggest solar-battery hybrid reaches financial close",
+          "summary": "Renew Economy 12 月 9 日报道 Frontier Energy 澳交所公告。Waroona 一期 132 兆瓦光伏加 81.5 兆瓦电池，储能最长 7 小时，债务融资上限 2.8 亿澳元，7 月完成 1.1 亿澳元股权募集，投产目标 2028 年。",
+          "url": "https://reneweconomy.com.au/construction-ramps-up-as-states-biggest-solar-battery-hybrid-reaches-financial-close/",
+          "published": "2026-12-09",
+          "source": "Renew Economy",
+          "primary": true
+        }
+      ]
+    },
+    "search_text": "本期主线是储能开始按时长计价。新南威尔士州长时储能招标授标 1,288 兆瓦、12,302 兆瓦时，平均时长 9.55 小时。六个中标项目里五个是锂电池，唯一抽水蓄能项目时长 8.5 小时。六氟磷酸锂基准价 71250 元/吨落在一年最低。招标把容量与时长分开标价，电池在长时段排到抽水蓄能之前。\n本期 12 条一手来源，发布于 12 月 9 日。新南威尔士州长时储能授标 1,288 兆瓦、12,302 兆瓦时，平均 9.55 小时，五个电池项目时长全部超过唯一抽水蓄能。发电侧授标 7.1 吉瓦，风电名义均价 175 澳元。六氟磷酸锂基准价 71250 元/吨等于一年最小值，均差重新扩大 106.25 元。海上风电累计 51.27 吉瓦。国家能源局修订许可证注销办法，公告期 30 日。\n储能按时长计价，新州长时储能平均 9.55 小时，电池时长超过抽水蓄能。六氟磷酸锂基准价一年最低，均差重新扩大。海上风电累计 51.27 吉瓦。许可证注销公告期 30 日。"
+  },
+  {
+    "schema_version": 1,
     "date": "2026-12-09",
     "generated_at": "2026-12-09T07:32:57+08:00",
     "model": "Qoder",
